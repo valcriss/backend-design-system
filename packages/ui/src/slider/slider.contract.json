@@ -3,7 +3,7 @@
   "category": "forms",
   "status": "stable",
   "summary": "A single-value slider for a bounded numeric range.",
-  "import": "import { Slider } from '@backoffice-ds/ui';",
+  "import": "import { Slider } from '@valcriss/backoffice-ds-ui';",
   "props": {
     "variant": {"type":"enum","values":["danger","warning","primary","secondary"],"required":false,"default":"primary","description":"Accent color of the native range control, independent of validation."},
     "label": {

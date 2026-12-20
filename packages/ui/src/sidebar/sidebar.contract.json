@@ -55,7 +55,7 @@
   ],
   "category": "navigation",
   "status": "stable",
-  "import": "import { Sidebar } from '@backoffice-ds/ui';",
+  "import": "import { Sidebar } from '@valcriss/backoffice-ds-ui';",
   "tokens": [
     "--ds-border-width-thick",
     "--ds-border-width-thin",

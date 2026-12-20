@@ -1,4 +1,4 @@
-import tokensFile from '@backoffice-ds/tokens/tokens.json';
+import tokensFile from '@valcriss/backoffice-ds-tokens/tokens.json';
 
 interface TokenEntry {
   path: string;

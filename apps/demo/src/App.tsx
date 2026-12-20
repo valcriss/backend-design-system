@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { Badge, Breadcrumb, Button, Card, Dialog, InfoPanel, Pagination, ProgressBar, Search, Select, Sidebar, Switch, Table, Tags, UserMenu } from '@backoffice-ds/ui';
-import type { SidebarGroup, UserMenuItem } from '@backoffice-ds/ui';
+import { Badge, Breadcrumb, Button, Card, Dialog, InfoPanel, Pagination, ProgressBar, Search, Select, Sidebar, Switch, Table, Tags, UserMenu } from '@valcriss/backoffice-ds-ui';
+import type { SidebarGroup, UserMenuItem } from '@valcriss/backoffice-ds-ui';
 import { initialRequests } from './data';
 import type { Request, RequestStatus } from './data';
 import { RequestForm } from './RequestForm';

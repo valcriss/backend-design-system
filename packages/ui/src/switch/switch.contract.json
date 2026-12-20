@@ -3,7 +3,7 @@
   "category": "forms",
   "status": "stable",
   "summary": "On/off switch for an immediately applied setting.",
-  "import": "import { Switch } from '@backoffice-ds/ui';",
+  "import": "import { Switch } from '@valcriss/backoffice-ds-ui';",
   "props": {
     "variant": {"type":"enum","values":["danger","warning","primary","secondary"],"required":false,"default":"primary","description":"Color of the track when on; off and disabled remain neutral."},
     "label": {

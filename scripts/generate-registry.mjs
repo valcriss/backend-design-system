@@ -18,7 +18,7 @@ const rel = (p) => posix(relative(root, p));
 
 const tokensPath = join(root, 'packages/tokens/dist/tokens.json');
 if (!existsSync(tokensPath)) {
-  console.error('packages/tokens/dist/tokens.json is missing. Build tokens first: pnpm --filter @backoffice-ds/tokens build');
+  console.error('packages/tokens/dist/tokens.json is missing. Build tokens first: pnpm --filter @valcriss/backoffice-ds-tokens build');
   process.exit(1);
 }
 const { prefix, tokens: allTokens } = JSON.parse(readFileSync(tokensPath, 'utf8'));

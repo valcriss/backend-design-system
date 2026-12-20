@@ -1,5 +1,5 @@
 import type { Decorator, Preview } from '@storybook/react-vite';
-import '@backoffice-ds/tokens/css';
+import '@valcriss/backoffice-ds-tokens/css';
 import './preview.css';
 
 // Toolbar switches write the same attributes the real apps use: [data-theme] and [data-density].

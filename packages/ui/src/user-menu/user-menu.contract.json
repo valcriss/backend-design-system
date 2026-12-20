@@ -74,7 +74,7 @@
   ],
   "category": "navigation",
   "status": "stable",
-  "import": "import { UserMenu } from '@backoffice-ds/ui';",
+  "import": "import { UserMenu } from '@valcriss/backoffice-ds-ui';",
   "tokens": [
     "--ds-border-width-thick",
     "--ds-border-width-thin",

@@ -1,7 +1,6 @@
 {
-  "name": "@backoffice-ds/tokens",
-  "version": "0.0.0",
-  "private": true,
+  "name": "@valcriss/backoffice-ds-tokens",
+  "version": "0.1.0",
   "type": "module",
   "description": "Design tokens (DTCG source) compiled to CSS variables and JSON.",
   "files": [
@@ -18,5 +17,13 @@
   },
   "devDependencies": {
     "style-dictionary": "^5.8.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/valcriss/backend-design-system.git",
+    "directory": "packages/tokens"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }

@@ -3,7 +3,7 @@
   "category": "display",
   "status": "stable",
   "summary": "Container for grouped content, with optional heading, footer and semantic accent.",
-  "import": "import { Card } from '@backoffice-ds/ui';",
+  "import": "import { Card } from '@valcriss/backoffice-ds-ui';",
   "props": {
     "variant": {
       "type": "enum",

@@ -3,7 +3,7 @@
   "category": "forms",
   "status": "stable",
   "summary": "Native file picker for one or more local attachments.",
-  "import": "import { FileInput } from '@backoffice-ds/ui';",
+  "import": "import { FileInput } from '@valcriss/backoffice-ds-ui';",
   "props": {
     "label": {
       "type": "string",

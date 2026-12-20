@@ -3,7 +3,7 @@
   "category": "forms",
   "status": "stable",
   "summary": "A binary checkbox, optionally displaying an indeterminate state.",
-  "import": "import { Checkbox } from '@backoffice-ds/ui';",
+  "import": "import { Checkbox } from '@valcriss/backoffice-ds-ui';",
   "props": {
     "variant": {"type":"enum","values":["danger","warning","primary","secondary"],"required":false,"default":"primary","description":"Color of checked or indeterminate selection, independent of validation and disabled states."},
     "label": {

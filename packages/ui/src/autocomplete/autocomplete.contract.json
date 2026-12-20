@@ -3,7 +3,7 @@
   "category": "forms",
   "status": "stable",
   "summary": "Text field offering suggestions while allowing free text.",
-  "import": "import { Autocomplete } from '@backoffice-ds/ui';",
+  "import": "import { Autocomplete } from '@valcriss/backoffice-ds-ui';",
   "props": {
     "variant": {"type":"enum","values":["danger","warning","primary","secondary"],"required":false,"default":"primary","description":"Semantic highlight for selected suggestions; field validation remains independent."},
     "label": {

@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Autocomplete, Button, Checkbox, FileInput, InfoPanel, NumberInput, Radio, Slider, Tags, TextInput, Tooltip } from '@backoffice-ds/ui';
-import type { TagItem } from '@backoffice-ds/ui';
+import { Autocomplete, Button, Checkbox, FileInput, InfoPanel, NumberInput, Radio, Slider, Tags, TextInput, Tooltip } from '@valcriss/backoffice-ds-ui';
+import type { TagItem } from '@valcriss/backoffice-ds-ui';
 import { initialRequests } from './data';
 import type { Request } from './data';
 import { t } from './i18n';

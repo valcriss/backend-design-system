@@ -3,7 +3,7 @@
   "category": "forms",
   "status": "stable",
   "summary": "A labeled group of mutually exclusive radio options.",
-  "import": "import { Radio } from '@backoffice-ds/ui';",
+  "import": "import { Radio } from '@valcriss/backoffice-ds-ui';",
   "props": {
     "variant": {"type":"enum","values":["danger","warning","primary","secondary"],"required":false,"default":"primary","description":"Accent color of selected radio options; does not change validation."},
     "label": {

@@ -3,7 +3,7 @@
   "category": "overlays",
   "status": "stable",
   "summary": "Accessible modal dialog for record creation, editing and focused tasks.",
-  "import": "import { Dialog } from '@backoffice-ds/ui';",
+  "import": "import { Dialog } from '@valcriss/backoffice-ds-ui';",
   "props": {
     "title": { "type": "string", "required": true, "description": "Translated visible title identifying the task." },
     "closeLabel": { "type": "string", "required": true, "description": "Translated accessible label for the close button." },

@@ -23,7 +23,7 @@ pnpm install
 Construire les tokens, dont Storybook lit les variables CSS :
 
 ```powershell
-pnpm --filter @backoffice-ds/tokens build
+pnpm --filter @valcriss/backoffice-ds-tokens build
 ```
 
 Démarrer Storybook :
@@ -50,7 +50,7 @@ Les contrôles sont définis à partir des contrats des composants ; les stories
 Les stories se rechargent à chaud quand vous modifiez un composant. Pour que les changements de tokens (`packages/tokens/src`) soient aussi pris en compte, lancez dans un second terminal :
 
 ```powershell
-pnpm --filter @backoffice-ds/tokens dev
+pnpm --filter @valcriss/backoffice-ds-tokens dev
 ```
 
 ### Build statique
@@ -85,6 +85,85 @@ pnpm --filter @backoffice-ds/demo preview
 
 Ouvrir <http://localhost:4173>. Les modifications des données fictives restent en mémoire et sont réinitialisées au rechargement.
 
+## Utiliser le design system dans un autre projet
+
+Les trois packages sont distribués ensemble sur GitHub Packages, sous le
+namespace du propriétaire du dépôt (`@valcriss`). Ils utilisent la même version.
+
+| Package | Contenu |
+|---|---|
+| `@valcriss/backoffice-ds-ui` | Composants React, types TypeScript et CSS |
+| `@valcriss/backoffice-ds-tokens` | Variables CSS et tokens JSON |
+| `@valcriss/backoffice-ds-agent` | Instructions, catalogue, contrats, guides et exemples pour les agents IA |
+
+### Installer les packages
+
+Dans le projet consommateur (React 19), créer un fichier `.npmrc` :
+
+```ini
+@valcriss:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${GITHUB_PACKAGES_TOKEN}
+```
+
+Définir la variable d'environnement `GITHUB_PACKAGES_TOKEN` avec un token
+GitHub (classic) disposant de `read:packages` et des droits d'accès aux packages.
+Ne jamais inscrire la valeur du token dans le dépôt. Après publication :
+
+```powershell
+pnpm add @valcriss/backoffice-ds-ui@0.1.0 @valcriss/backoffice-ds-tokens@0.1.0
+pnpm add -D @valcriss/backoffice-ds-agent@0.1.0
+```
+
+Importer les styles une seule fois au point d'entrée de l'application :
+
+```tsx
+import '@valcriss/backoffice-ds-tokens/css';
+import '@valcriss/backoffice-ds-ui/styles.css';
+import { Button } from '@valcriss/backoffice-ds-ui';
+```
+
+### Configurer Claude Code et Codex
+
+Ajouter ces instructions au fichier `AGENTS.md` du projet consommateur :
+
+```markdown
+Toutes les interfaces doivent utiliser le Backoffice Design System.
+Avant toute modification d'interface, lire et appliquer :
+node_modules/@valcriss/backoffice-ds-agent/dist/AGENTS.md
+
+Consulter le registre et les contrats relatifs aux composants utilisés.
+Ne pas inventer de composants, de propriétés, de variants ni de tokens.
+Importer les composants depuis @valcriss/backoffice-ds-ui.
+```
+
+Si le projet utilise un fichier `CLAUDE.md`, y ajouter `@AGENTS.md`.
+Les agents n'ont pas besoin de cloner le dépôt du design system ou de lancer Storybook.
+
+### Publier une version
+
+Le workflow GitHub Actions `Publish packages` est déclenché par un tag
+`vMAJEURE.MINEURE.CORRECTIF`. Il vérifie la cohérence des versions, le registre,
+la compilation, les types, le lint et les tests avant de publier les trois archives npm.
+Il utilise le `GITHUB_TOKEN` du workflow avec la permission `packages: write` ;
+aucun secret supplémentaire n'est requis pour la publication depuis ce dépôt.
+
+Pour la première publication (version préparée : 0.1.0), après avoir commité
+et poussé les modifications sur main :
+
+```powershell
+pnpm release:check
+git tag v0.1.0
+git push origin v0.1.0
+```
+
+Pour une version ultérieure, modifier la version dans les quatre fichiers
+`package.json` (racine, `packages/ui`, `packages/tokens`, `packages/agent`),
+mettre à jour le lockfile avec `pnpm install`, puis commiter les changements
+et pousser le tag correspondant. Ne pas réutiliser un numéro déjà publié.
+Les packages créés peuvent rester privés ; gérer leur visibilité et l'accès
+des autres dépôts dans GitHub Packages. En cas de publication partielle,
+vérifier les versions déjà présentes avant de publier les archives manquantes.
+
 ## Autres commandes
 
 ```powershell
@@ -100,6 +179,7 @@ pnpm registry      # régénère registry.json et llms.txt
 ```
 packages/tokens    tokens DTCG -> variables CSS + tokens.json
 packages/ui        composants (contrat, exemples, tests, stories)
+packages/agent     bundle de documentation pour les agents IA
 apps/storybook     atelier pour les humains
 apps/demo          exemple autonome de backoffice React
 scripts/           génération du registre

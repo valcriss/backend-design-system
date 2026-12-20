@@ -3,7 +3,7 @@
   "category": "navigation",
   "status": "stable",
   "summary": "Previous and next navigation for a paginated data view.",
-  "import": "import { Pagination } from '@backoffice-ds/ui';",
+  "import": "import { Pagination } from '@valcriss/backoffice-ds-ui';",
   "props": {
     "page": {
       "type": "number",

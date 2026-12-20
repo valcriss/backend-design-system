@@ -1,0 +1,47 @@
+name: Publish packages
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+
+permissions:
+  contents: read
+  packages: write
+
+concurrency:
+  group: publish-packages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+          registry-url: https://npm.pkg.github.com
+          scope: '@valcriss'
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm release:check "$GITHUB_REF_NAME"
+      - run: pnpm registry:check
+      - run: pnpm build
+      - run: pnpm typecheck
+      - run: pnpm lint
+      - run: pnpm test
+      - name: Pack all three packages
+        run: |
+          mkdir -p "$RUNNER_TEMP/ds-packages"
+          pnpm --dir packages/tokens pack --out "$RUNNER_TEMP/ds-packages/tokens.tgz"
+          pnpm --dir packages/ui pack --out "$RUNNER_TEMP/ds-packages/ui.tgz"
+          pnpm --dir packages/agent pack --out "$RUNNER_TEMP/ds-packages/agent.tgz"
+      - name: Publish packages
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          npm publish "$RUNNER_TEMP/ds-packages/tokens.tgz"
+          npm publish "$RUNNER_TEMP/ds-packages/ui.tgz"
+          npm publish "$RUNNER_TEMP/ds-packages/agent.tgz"

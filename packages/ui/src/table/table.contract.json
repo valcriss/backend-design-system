@@ -3,7 +3,7 @@
   "category": "data",
   "status": "stable",
   "summary": "Data table with explicit ready, loading, empty, error and forbidden states.",
-  "import": "import { Table } from '@backoffice-ds/ui';",
+  "import": "import { Table } from '@valcriss/backoffice-ds-ui';",
   "props": {
     "label": {
       "type": "string",

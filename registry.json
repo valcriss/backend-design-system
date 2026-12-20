@@ -747,7 +747,7 @@
       "category": "forms",
       "status": "stable",
       "summary": "Text field offering suggestions while allowing free text.",
-      "import": "import { Autocomplete } from '@backoffice-ds/ui';",
+      "import": "import { Autocomplete } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/autocomplete/autocomplete.contract.json",
         "guide": "packages/ui/src/autocomplete/autocomplete.md",
@@ -760,7 +760,7 @@
       "category": "display",
       "status": "stable",
       "summary": "Compact inline label indicating status or category.",
-      "import": "import { Badge } from '@backoffice-ds/ui';",
+      "import": "import { Badge } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/badge/badge.contract.json",
         "guide": "packages/ui/src/badge/badge.md",
@@ -773,7 +773,7 @@
       "category": "navigation",
       "status": "stable",
       "summary": "Hierarchical navigation links with the current page identified.",
-      "import": "import { Breadcrumb } from '@backoffice-ds/ui';",
+      "import": "import { Breadcrumb } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/breadcrumb/breadcrumb.contract.json",
         "guide": "packages/ui/src/breadcrumb/breadcrumb.md",
@@ -786,7 +786,7 @@
       "category": "foundations",
       "status": "stable",
       "summary": "Triggers an action (save, delete, export...). Not for navigation to another page.",
-      "import": "import { Button } from '@backoffice-ds/ui';",
+      "import": "import { Button } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/button/button.contract.json",
         "guide": "packages/ui/src/button/button.md",
@@ -799,7 +799,7 @@
       "category": "display",
       "status": "stable",
       "summary": "Container for grouped content, with optional heading, footer and semantic accent.",
-      "import": "import { Card } from '@backoffice-ds/ui';",
+      "import": "import { Card } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/card/card.contract.json",
         "guide": "packages/ui/src/card/card.md",
@@ -812,7 +812,7 @@
       "category": "forms",
       "status": "stable",
       "summary": "A binary checkbox, optionally displaying an indeterminate state.",
-      "import": "import { Checkbox } from '@backoffice-ds/ui';",
+      "import": "import { Checkbox } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/checkbox/checkbox.contract.json",
         "guide": "packages/ui/src/checkbox/checkbox.md",
@@ -825,7 +825,7 @@
       "category": "overlays",
       "status": "stable",
       "summary": "Accessible modal dialog for record creation, editing and focused tasks.",
-      "import": "import { Dialog } from '@backoffice-ds/ui';",
+      "import": "import { Dialog } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/dialog/dialog.contract.json",
         "guide": "packages/ui/src/dialog/dialog.md",
@@ -838,7 +838,7 @@
       "category": "forms",
       "status": "stable",
       "summary": "Native file picker for one or more local attachments.",
-      "import": "import { FileInput } from '@backoffice-ds/ui';",
+      "import": "import { FileInput } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/file-input/file-input.contract.json",
         "guide": "packages/ui/src/file-input/file-input.md",
@@ -851,7 +851,7 @@
       "category": "display",
       "status": "stable",
       "summary": "Information or contextual feedback area with an icon and semantic emphasis.",
-      "import": "import { InfoPanel } from '@backoffice-ds/ui';",
+      "import": "import { InfoPanel } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/info-panel/info-panel.contract.json",
         "guide": "packages/ui/src/info-panel/info-panel.md",
@@ -864,7 +864,7 @@
       "category": "forms",
       "status": "stable",
       "summary": "Numeric entry supporting empty values, bounds and a step.",
-      "import": "import { NumberInput } from '@backoffice-ds/ui';",
+      "import": "import { NumberInput } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/number-input/number-input.contract.json",
         "guide": "packages/ui/src/number-input/number-input.md",
@@ -877,7 +877,7 @@
       "category": "navigation",
       "status": "stable",
       "summary": "Previous and next navigation for a paginated data view.",
-      "import": "import { Pagination } from '@backoffice-ds/ui';",
+      "import": "import { Pagination } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/pagination/pagination.contract.json",
         "guide": "packages/ui/src/pagination/pagination.md",
@@ -890,7 +890,7 @@
       "category": "display",
       "status": "stable",
       "summary": "Read-only determinate or indeterminate progress of a task or operation.",
-      "import": "import { ProgressBar } from '@backoffice-ds/ui';",
+      "import": "import { ProgressBar } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/progress-bar/progress-bar.contract.json",
         "guide": "packages/ui/src/progress-bar/progress-bar.md",
@@ -903,7 +903,7 @@
       "category": "forms",
       "status": "stable",
       "summary": "A labeled group of mutually exclusive radio options.",
-      "import": "import { Radio } from '@backoffice-ds/ui';",
+      "import": "import { Radio } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/radio/radio.contract.json",
         "guide": "packages/ui/src/radio/radio.md",
@@ -916,7 +916,7 @@
       "category": "forms",
       "status": "stable",
       "summary": "Search entry with a magnifying-glass icon and optional native clear affordance.",
-      "import": "import { Search } from '@backoffice-ds/ui';",
+      "import": "import { Search } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/search/search.contract.json",
         "guide": "packages/ui/src/search/search.md",
@@ -929,7 +929,7 @@
       "category": "forms",
       "status": "stable",
       "summary": "Searchable single-selection field with a controlled option key.",
-      "import": "import { Select } from '@backoffice-ds/ui';",
+      "import": "import { Select } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/select/select.contract.json",
         "guide": "packages/ui/src/select/select.md",
@@ -942,7 +942,7 @@
       "category": "navigation",
       "status": "stable",
       "summary": "Grouped, collapsible side navigation with a controlled active location.",
-      "import": "import { Sidebar } from '@backoffice-ds/ui';",
+      "import": "import { Sidebar } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/sidebar/sidebar.contract.json",
         "guide": "packages/ui/src/sidebar/sidebar.md",
@@ -955,7 +955,7 @@
       "category": "forms",
       "status": "stable",
       "summary": "A single-value slider for a bounded numeric range.",
-      "import": "import { Slider } from '@backoffice-ds/ui';",
+      "import": "import { Slider } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/slider/slider.contract.json",
         "guide": "packages/ui/src/slider/slider.md",
@@ -968,7 +968,7 @@
       "category": "forms",
       "status": "stable",
       "summary": "On/off switch for an immediately applied setting.",
-      "import": "import { Switch } from '@backoffice-ds/ui';",
+      "import": "import { Switch } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/switch/switch.contract.json",
         "guide": "packages/ui/src/switch/switch.md",
@@ -981,7 +981,7 @@
       "category": "data",
       "status": "stable",
       "summary": "Data table with explicit ready, loading, empty, error and forbidden states.",
-      "import": "import { Table } from '@backoffice-ds/ui';",
+      "import": "import { Table } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/table/table.contract.json",
         "guide": "packages/ui/src/table/table.md",
@@ -994,7 +994,7 @@
       "category": "display",
       "status": "stable",
       "summary": "A labeled list of tags with optional remove actions and semantic variants.",
-      "import": "import { Tags } from '@backoffice-ds/ui';",
+      "import": "import { Tags } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/tags/tags.contract.json",
         "guide": "packages/ui/src/tags/tags.md",
@@ -1007,7 +1007,7 @@
       "category": "forms",
       "status": "stable",
       "summary": "Single-line text entry with label, help and validation.",
-      "import": "import { TextInput } from '@backoffice-ds/ui';",
+      "import": "import { TextInput } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/text-input/text-input.contract.json",
         "guide": "packages/ui/src/text-input/text-input.md",
@@ -1020,7 +1020,7 @@
       "category": "display",
       "status": "stable",
       "summary": "Short contextual help revealed when a button is hovered or focused.",
-      "import": "import { Tooltip } from '@backoffice-ds/ui';",
+      "import": "import { Tooltip } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/tooltip/tooltip.contract.json",
         "guide": "packages/ui/src/tooltip/tooltip.md",
@@ -1033,7 +1033,7 @@
       "category": "navigation",
       "status": "stable",
       "summary": "Header account identity with an avatar and accessible actions menu.",
-      "import": "import { UserMenu } from '@backoffice-ds/ui';",
+      "import": "import { UserMenu } from '@valcriss/backoffice-ds-ui';",
       "files": {
         "contract": "packages/ui/src/user-menu/user-menu.contract.json",
         "guide": "packages/ui/src/user-menu/user-menu.md",

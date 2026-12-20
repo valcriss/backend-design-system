@@ -3,7 +3,7 @@
   "category": "display",
   "status": "stable",
   "summary": "Information or contextual feedback area with an icon and semantic emphasis.",
-  "import": "import { InfoPanel } from '@backoffice-ds/ui';",
+  "import": "import { InfoPanel } from '@valcriss/backoffice-ds-ui';",
   "props": {
     "variant": {
       "type": "enum",

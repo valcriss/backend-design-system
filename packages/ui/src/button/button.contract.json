@@ -3,7 +3,7 @@
   "category": "foundations",
   "status": "stable",
   "summary": "Triggers an action (save, delete, export...). Not for navigation to another page.",
-  "import": "import { Button } from '@backoffice-ds/ui';",
+  "import": "import { Button } from '@valcriss/backoffice-ds-ui';",
   "props": {
     "variant": {
       "type": "enum",

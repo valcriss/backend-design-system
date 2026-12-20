@@ -5,6 +5,10 @@
       "dependsOn": ["^build"],
       "outputs": ["dist/**", "storybook-static/**"]
     },
+    "@valcriss/backoffice-ds-agent#build": {
+      "cache": false,
+      "outputs": ["dist/**"]
+    },
     "@backoffice-ds/storybook#build": {
       "dependsOn": ["^build"],
       "inputs": ["$TURBO_DEFAULT$", "$TURBO_ROOT$/packages/ui/src/**"],

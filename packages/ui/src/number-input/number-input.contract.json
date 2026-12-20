@@ -3,7 +3,7 @@
   "category": "forms",
   "status": "stable",
   "summary": "Numeric entry supporting empty values, bounds and a step.",
-  "import": "import { NumberInput } from '@backoffice-ds/ui';",
+  "import": "import { NumberInput } from '@valcriss/backoffice-ds-ui';",
   "props": {
     "label": {
       "type": "string",

@@ -2,6 +2,8 @@
 
 React design system for backoffice UIs (data-dense screens: lists, detail, forms). Read this file first, then use the index.
 
+When consuming the published `@valcriss/backoffice-ds-agent` package, resolve the paths below from `node_modules/@valcriss/backoffice-ds-agent/dist/`. Source and example files are reference material only: import components from `@valcriss/backoffice-ds-ui`, not from the documentation bundle. The commands and contribution checklist below apply only to the design system repository, not to consuming applications.
+
 ## Where to look (load only what you need)
 
 1. [registry.json](registry.json): index of every consumable token and component.
@@ -13,7 +15,7 @@ If a component or token is not in the registry, it does not exist. Do not invent
 
 ## Hard rules
 
-- Import UI only from `@backoffice-ds/ui`. Never import `react-aria-components` in product code.
+- Import UI only from `@valcriss/backoffice-ds-ui`. Never import `react-aria-components` in product code.
 - No raw values. Never write hex colors, `rgb()`, or pixel sizes. Use CSS variables from the registry: `var(--ds-color-text-primary)`, `var(--ds-space-3)`, `var(--ds-radius-md)`.
 - Use **semantic** color tokens (`color.surface.*`, `color.text.*`, `color.border.*`, `color.action.*`, `color.feedback.*`). The raw palette (`color.blue.600`...) is not consumable.
 - Do not set height, padding or font size on controls. They follow density tokens (`[data-density]`).
@@ -31,8 +33,8 @@ If a component or token is not in the registry, it does not exist. Do not invent
 Set `data-theme="dark"` and `data-density="compact|default|comfortable"` on `<html>`. Import styles once:
 
 ```ts
-import '@backoffice-ds/tokens/css';
-import '@backoffice-ds/ui/styles.css';
+import '@valcriss/backoffice-ds-tokens/css';
+import '@valcriss/backoffice-ds-ui/styles.css';
 ```
 
 ## Commands
@@ -58,6 +60,7 @@ Create `packages/ui/src/<name>/` with: `<name>.tsx`, `<name>.module.css`, `<name
 ```
 packages/tokens   DTCG JSON -> CSS variables + tokens.json
 packages/ui       components (contract, examples, tests, stories)
+packages/agent    generated documentation bundle for consuming projects
 apps/storybook    human workshop, independent from this guide
 scripts/          registry generation
 ```

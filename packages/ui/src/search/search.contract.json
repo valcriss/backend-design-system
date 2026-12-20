@@ -3,7 +3,7 @@
   "category": "forms",
   "status": "stable",
   "summary": "Search entry with a magnifying-glass icon and optional native clear affordance.",
-  "import": "import { Search } from '@backoffice-ds/ui';",
+  "import": "import { Search } from '@valcriss/backoffice-ds-ui';",
   "props": {
     "label": {
       "type": "string",

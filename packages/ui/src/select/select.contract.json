@@ -3,7 +3,7 @@
   "category": "forms",
   "status": "stable",
   "summary": "Searchable single-selection field with a controlled option key.",
-  "import": "import { Select } from '@backoffice-ds/ui';",
+  "import": "import { Select } from '@valcriss/backoffice-ds-ui';",
   "props": {
     "variant": {"type":"enum","values":["danger","warning","primary","secondary"],"required":false,"default":"primary","description":"Semantic highlight for the selected option; field validation remains independent."},
     "label": {

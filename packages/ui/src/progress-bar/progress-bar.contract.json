@@ -3,7 +3,7 @@
   "category": "display",
   "status": "stable",
   "summary": "Read-only determinate or indeterminate progress of a task or operation.",
-  "import": "import { ProgressBar } from '@backoffice-ds/ui';",
+  "import": "import { ProgressBar } from '@valcriss/backoffice-ds-ui';",
   "props": {
     "label": { "type": "string", "required": true, "description": "Translated accessible name identifying the task, even when the visible label is hidden." },
     "value": { "type": "number", "required": false, "default": 0, "description": "Progress as a percentage from 0 to 100; clamped to this range and ignored when indeterminate." },

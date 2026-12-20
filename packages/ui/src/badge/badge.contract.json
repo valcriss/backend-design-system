@@ -3,7 +3,7 @@
   "category": "display",
   "status": "stable",
   "summary": "Compact inline label indicating status or category.",
-  "import": "import { Badge } from '@backoffice-ds/ui';",
+  "import": "import { Badge } from '@valcriss/backoffice-ds-ui';",
   "props": {
     "variant": {
       "type": "enum",

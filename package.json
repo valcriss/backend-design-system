@@ -1,7 +1,7 @@
 {
   "name": "backoffice-design-system",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.1.0",
   "type": "module",
   "packageManager": "pnpm@12.16.1",
   "engines": {
@@ -15,8 +15,9 @@
     "lint": "turbo run lint",
     "storybook": "pnpm --filter @backoffice-ds/storybook dev",
     "demo": "turbo run dev --filter=@backoffice-ds/demo",
-    "registry": "pnpm --filter @backoffice-ds/tokens build && node scripts/generate-registry.mjs",
-    "registry:check": "pnpm --filter @backoffice-ds/tokens build && node scripts/generate-registry.mjs --check"
+    "registry": "pnpm --filter @valcriss/backoffice-ds-tokens build && node scripts/generate-registry.mjs",
+    "registry:check": "pnpm --filter @valcriss/backoffice-ds-tokens build && node scripts/generate-registry.mjs --check",
+    "release:check": "node scripts/check-release.mjs"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

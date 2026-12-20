@@ -3,7 +3,7 @@
   "category": "forms",
   "status": "stable",
   "summary": "Single-line text entry with label, help and validation.",
-  "import": "import { TextInput } from '@backoffice-ds/ui';",
+  "import": "import { TextInput } from '@valcriss/backoffice-ds-ui';",
   "props": {
     "label": {
       "type": "string",

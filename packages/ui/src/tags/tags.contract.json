@@ -3,7 +3,7 @@
   "category": "display",
   "status": "stable",
   "summary": "A labeled list of tags with optional remove actions and semantic variants.",
-  "import": "import { Tags } from '@backoffice-ds/ui';",
+  "import": "import { Tags } from '@valcriss/backoffice-ds-ui';",
   "props": {
     "label": {
       "type": "string",

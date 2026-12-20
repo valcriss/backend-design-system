@@ -3,7 +3,7 @@
   "category": "display",
   "status": "stable",
   "summary": "Short contextual help revealed when a button is hovered or focused.",
-  "import": "import { Tooltip } from '@backoffice-ds/ui';",
+  "import": "import { Tooltip } from '@valcriss/backoffice-ds-ui';",
   "props": {
     "label": {
       "type": "string",

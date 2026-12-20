@@ -3,7 +3,7 @@
   "category": "navigation",
   "status": "stable",
   "summary": "Hierarchical navigation links with the current page identified.",
-  "import": "import { Breadcrumb } from '@backoffice-ds/ui';",
+  "import": "import { Breadcrumb } from '@valcriss/backoffice-ds-ui';",
   "props": {
     "label": {
       "type": "string",
