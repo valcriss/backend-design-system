@@ -5,4 +5,4 @@ storybook-static/
 *.tsbuildinfo
 coverage/
 .DS_Store
-.storybook/storybook.lock
+**/.storybook/storybook.lock
