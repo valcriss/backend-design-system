@@ -1,9 +1,11 @@
 {
   "name": "@valcriss/backoffice-ds-agent",
-  "version": "0.1.0",
+  "version": "0.1.3",
   "type": "module",
   "description": "Versioned Backoffice Design System guide, registry, contracts and examples for AI agents.",
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/valcriss/backend-design-system.git",

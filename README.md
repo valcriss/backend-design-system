@@ -160,19 +160,23 @@ la compilation, les types, le lint et les tests avant de publier les trois archi
 Il utilise le `GITHUB_TOKEN` du workflow avec la permission `packages: write` ;
 aucun secret supplémentaire n'est requis pour la publication depuis ce dépôt.
 
-Pour la première publication (version préparée : 0.1.0), après avoir commité
-et poussé les modifications sur main :
+Pour préparer une nouvelle version (par exemple 0.1.3) :
 
 ```powershell
+pnpm release:version 0.1.3
+pnpm install --frozen-lockfile
 pnpm release:check
-git tag v0.1.0
-git push origin v0.1.0
+git add package.json packages/ui/package.json packages/tokens/package.json packages/agent/package.json
+git commit -m "chore: release 0.1.3"
+git push origin main
+git tag v0.1.3
+git push origin v0.1.3
 ```
 
-Pour une version ultérieure, modifier la version dans les quatre fichiers
-`package.json` (racine, `packages/ui`, `packages/tokens`, `packages/agent`),
-mettre à jour le lockfile avec `pnpm install`, puis commiter les changements
-et pousser le tag correspondant. Ne pas réutiliser un numéro déjà publié.
+La commande `release:version` synchronise les quatre fichiers `package.json`
+(racine, `packages/ui`, `packages/tokens`, `packages/agent`) sans créer de commit ni de tag.
+Ne modifier ni la version racine seule ni la version d'un seul package.
+Ne pas réutiliser un numéro déjà publié ou déplacer un tag existant.
 Les packages créés peuvent rester privés ; gérer leur visibilité et l'accès
 des autres dépôts dans GitHub Packages. En cas de publication partielle,
 vérifier les versions déjà présentes avant de publier les archives manquantes.
