@@ -1,0 +1,14 @@
+# Backoffice Design System
+
+> React design system for backoffice UIs. Tokens + component contracts, built for AI agents. Start with AGENTS.md.
+
+## Start here
+- [AGENTS.md](AGENTS.md): rules every agent must follow
+- [registry.json](registry.json): machine-readable index of tokens and components
+
+## Components
+- [Button](packages/ui/src/button/button.contract.json): Triggers an action (save, delete, export...). Not for navigation to another page. Guide: packages/ui/src/button/button.md. Examples: packages/ui/src/button/button.examples.tsx
+
+## Tokens
+- Source: packages/tokens/src (DTCG JSON). Consumable list with values: registry.json > tokens.items
+- CSS variables use the prefix --ds-. Use semantic tokens (color.text.*, color.surface.*, color.action.*...), foundation scales (space.*, radius.*, font.*) and density.*.

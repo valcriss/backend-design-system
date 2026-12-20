@@ -1,0 +1,8 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "types": []
+  },
+  "include": [".storybook", "docs", "../../packages/*/src/**/*.stories.tsx", "../../packages/*/src/css-modules.d.ts"]
+}

@@ -1,0 +1,19 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Introduction" />
+
+# Backoffice Design System
+
+This workshop is for **humans**: browse components, flip theme and density in the toolbar, check accessibility.
+
+AI agents do not use this app. They read the repository directly:
+
+- `AGENTS.md`: rules and entry point
+- `registry.json`: index of components and tokens
+- `packages/ui/src/<component>/<component>.contract.json`: the props contract
+- `packages/ui/src/<component>/<component>.examples.tsx`: canonical examples
+
+## Toolbar
+
+- **Theme**: light or dark, sets `data-theme` on `<html>`.
+- **Density**: compact, default or comfortable, sets `data-density` on `<html>`.

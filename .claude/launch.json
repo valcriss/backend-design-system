@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "storybook",
+      "runtimeExecutable": "mise",
+      "runtimeArgs": ["x", "pnpm@12.16.1", "--", "pnpm", "--filter", "@backoffice-ds/storybook", "dev"],
+      "port": 6006
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+html,
+body,
+.docs-story,
+.sb-show-main {
+  background-color: var(--ds-color-surface-default);
+  color: var(--ds-color-text-primary);
+  font-family: var(--ds-font-family-sans);
+}

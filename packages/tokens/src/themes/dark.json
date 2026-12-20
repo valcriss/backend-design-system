@@ -1,0 +1,73 @@
+{
+  "color": {
+    "$type": "color",
+    "surface": {
+      "default": { "$value": "{color.neutral.950}" },
+      "subtle": { "$value": "{color.neutral.900}" },
+      "raised": { "$value": "{color.neutral.900}" },
+      "overlay": { "$value": "{color.neutral.800}" }
+    },
+    "border": {
+      "default": { "$value": "{color.neutral.800}" },
+      "strong": { "$value": "{color.neutral.600}" }
+    },
+    "text": {
+      "primary": { "$value": "{color.neutral.50}" },
+      "secondary": { "$value": "{color.neutral.300}" },
+      "disabled": { "$value": "{color.neutral.600}" },
+      "inverse": { "$value": "{color.neutral.950}" },
+      "link": { "$value": "{color.blue.300}" }
+    },
+    "action": {
+      "primary": {
+        "default": { "$value": "{color.blue.400}" },
+        "hover": { "$value": "{color.blue.300}" },
+        "active": { "$value": "{color.blue.200}" },
+        "text": { "$value": "{color.neutral.950}" }
+      },
+      "secondary": {
+        "default": { "$value": "{color.neutral.900}" },
+        "hover": { "$value": "{color.neutral.800}" },
+        "active": { "$value": "{color.neutral.700}" },
+        "text": { "$value": "{color.neutral.50}" },
+        "border": { "$value": "{color.neutral.700}" }
+      },
+      "ghost": {
+        "hover": { "$value": "{color.neutral.800}" },
+        "active": { "$value": "{color.neutral.700}" },
+        "text": { "$value": "{color.neutral.100}" }
+      },
+      "danger": {
+        "default": { "$value": "{color.red.400}" },
+        "hover": { "$value": "{color.red.300}" },
+        "active": { "$value": "{color.red.200}" },
+        "text": { "$value": "{color.neutral.950}" }
+      },
+      "disabled": {
+        "default": { "$value": "{color.neutral.800}" },
+        "text": { "$value": "{color.neutral.600}" }
+      }
+    },
+    "focus": {
+      "ring": { "$value": "{color.blue.300}" }
+    },
+    "feedback": {
+      "success": {
+        "bg": { "$value": "{color.green.900}" },
+        "text": { "$value": "{color.green.100}" }
+      },
+      "warning": {
+        "bg": { "$value": "{color.amber.900}" },
+        "text": { "$value": "{color.amber.100}" }
+      },
+      "danger": {
+        "bg": { "$value": "{color.red.900}" },
+        "text": { "$value": "{color.red.100}" }
+      },
+      "info": {
+        "bg": { "$value": "{color.blue.900}" },
+        "text": { "$value": "{color.blue.100}" }
+      }
+    }
+  }
+}

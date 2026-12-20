@@ -1,0 +1,18 @@
+{
+  "density": {
+    "$type": "dimension",
+    "$description": "Density tokens. Components size themselves from these so the whole UI can switch density via [data-density].",
+    "control": {
+      "height": { "$value": "{space.8}" },
+      "padding-x": { "$value": "{space.3}" },
+      "gap": { "$value": "{space.2}" },
+      "font-size": { "$value": "{font.size.md}" }
+    },
+    "row": {
+      "height": { "$value": "{space.10}" }
+    },
+    "stack": {
+      "gap": { "$value": "{space.3}" }
+    }
+  }
+}

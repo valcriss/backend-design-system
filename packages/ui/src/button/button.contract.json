@@ -1,0 +1,108 @@
+{
+  "name": "Button",
+  "category": "foundations",
+  "status": "stable",
+  "summary": "Triggers an action (save, delete, export...). Not for navigation to another page.",
+  "import": "import { Button } from '@backoffice-ds/ui';",
+  "props": {
+    "variant": {
+      "type": "enum",
+      "values": ["primary", "secondary", "ghost", "danger"],
+      "default": "secondary",
+      "required": false,
+      "description": "Visual weight. primary = the single main action of a region; secondary = other actions; ghost = low emphasis (toolbars, table rows); danger = destructive action."
+    },
+    "isDisabled": {
+      "type": "boolean",
+      "required": false,
+      "description": "Disables the button. Use only when the action is unavailable for a reason the user can see. If it is a permission issue, follow conventions/permissions."
+    },
+    "isPending": {
+      "type": "boolean",
+      "required": false,
+      "description": "Shows a spinner and ignores presses while an async action runs. Keeps focus and announces the state to screen readers. Preferred over isDisabled during submission."
+    },
+    "type": {
+      "type": "enum",
+      "values": ["button", "submit", "reset"],
+      "default": "button",
+      "required": false,
+      "description": "Native button type. Use submit for the form's primary action."
+    },
+    "onPress": {
+      "type": "function",
+      "signature": "() => void",
+      "required": false,
+      "description": "Called on mouse click, touch tap, Enter or Space. Use this, never onClick."
+    },
+    "children": {
+      "type": "ReactNode",
+      "required": true,
+      "description": "Label. Short verb phrase (Save, Export CSV). Must be translated text, never a hardcoded string in real screens."
+    },
+    "aria-label": {
+      "type": "string",
+      "required": false,
+      "description": "Required when children is not readable text (for example an icon only)."
+    }
+  },
+  "states": ["default", "hovered", "pressed", "focus-visible", "disabled", "pending"],
+  "usage": {
+    "useWhen": [
+      "The user triggers an action: submit a form, open a dialog, run an export, confirm.",
+      "A toolbar or table row needs an action (use variant ghost)."
+    ],
+    "avoidWhen": [
+      "Navigating to another page: use a Link (not available yet; use a native anchor styled as text until it ships).",
+      "Destructive action without confirmation: wrap it with the destructive-action pattern."
+    ],
+    "rules": [
+      "At most one primary button per region (page header, dialog footer, form).",
+      "Destructive actions use variant=\"danger\" and require a confirmation step.",
+      "During an async action use isPending, not isDisabled.",
+      "Do not set colors, heights or paddings. Size follows density tokens ([data-density]).",
+      "Do not import react-aria-components in product code: use the DS components."
+    ]
+  },
+  "accessibility": [
+    "Native <button> semantics, keyboard activation with Enter and Space.",
+    "Visible focus ring (token color.focus.ring) on keyboard focus only.",
+    "isPending keeps the button focusable and announces the pending state.",
+    "Icon-only buttons must set aria-label."
+  ],
+  "tokens": [
+    "--ds-border-width-thick",
+    "--ds-border-width-thin",
+    "--ds-color-action-danger-active",
+    "--ds-color-action-danger-default",
+    "--ds-color-action-danger-hover",
+    "--ds-color-action-danger-text",
+    "--ds-color-action-disabled-default",
+    "--ds-color-action-disabled-text",
+    "--ds-color-action-ghost-active",
+    "--ds-color-action-ghost-hover",
+    "--ds-color-action-ghost-text",
+    "--ds-color-action-primary-active",
+    "--ds-color-action-primary-default",
+    "--ds-color-action-primary-hover",
+    "--ds-color-action-primary-text",
+    "--ds-color-action-secondary-active",
+    "--ds-color-action-secondary-border",
+    "--ds-color-action-secondary-default",
+    "--ds-color-action-secondary-hover",
+    "--ds-color-action-secondary-text",
+    "--ds-color-focus-ring",
+    "--ds-density-control-font-size",
+    "--ds-density-control-gap",
+    "--ds-density-control-height",
+    "--ds-density-control-padding-x",
+    "--ds-font-family-sans",
+    "--ds-font-line-height-tight",
+    "--ds-font-weight-medium",
+    "--ds-motion-duration-fast",
+    "--ds-motion-easing-standard",
+    "--ds-radius-full",
+    "--ds-radius-md"
+  ],
+  "related": []
+}

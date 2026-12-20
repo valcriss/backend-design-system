@@ -1,0 +1,22 @@
+{
+  "name": "@backoffice-ds/tokens",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Design tokens (DTCG source) compiled to CSS variables and JSON.",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    "./css": "./dist/tokens.css",
+    "./tokens.json": "./dist/tokens.json"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --watch",
+    "lint": "node build.mjs --validate-only"
+  },
+  "devDependencies": {
+    "style-dictionary": "^5.8.1"
+  }
+}
