@@ -13,7 +13,7 @@
     "typecheck": "turbo run typecheck",
     "test": "turbo run test",
     "lint": "turbo run lint",
-    "storybook": "pnpm --filter @backoffice-ds/storybook dev",
+    "storybook": "turbo run dev --filter=@backoffice-ds/storybook",
     "demo": "turbo run dev --filter=@backoffice-ds/demo",
     "registry": "pnpm --filter @valcriss/backoffice-ds-tokens build && node scripts/generate-registry.mjs",
     "registry:check": "pnpm --filter @valcriss/backoffice-ds-tokens build && node scripts/generate-registry.mjs --check",

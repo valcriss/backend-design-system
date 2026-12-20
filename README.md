@@ -20,19 +20,22 @@ Installer les dépendances (une seule fois, puis après chaque changement de `pa
 pnpm install
 ```
 
-Construire les tokens, dont Storybook lit les variables CSS :
-
-```powershell
-pnpm --filter @valcriss/backoffice-ds-tokens build
-```
-
-Démarrer Storybook :
+Démarrer Storybook (les tokens sont compilés automatiquement) :
 
 ```powershell
 pnpm storybook
 ```
 
 Ouvrir <http://localhost:6006>.
+
+Si le port 6006 est déjà utilisé, arrêter l'ancienne instance dans son terminal
+avec Ctrl+C, ou démarrer sur un autre port :
+
+```powershell
+pnpm storybook -- --port 6007
+```
+
+Ouvrir alors <http://localhost:6007>.
 
 Dans la barre d'outils de Storybook :
 
@@ -75,6 +78,16 @@ pnpm demo
 ```
 
 La commande `pnpm demo` construit automatiquement les dépendances du design system via Turbo, puis lance Vite. Ouvrir <http://localhost:5173>.
+
+Après une mise à jour des noms ou des versions des packages du workspace, relancer
+`pnpm install` à la racine avant de démarrer la démo ou Storybook. Les deux
+applications utilisent les packages locaux du workspace, pas GitHub Packages.
+Si le port 5173 est déjà utilisé, arrêter l'ancienne instance avec Ctrl+C ou
+choisir un autre port :
+
+```powershell
+pnpm demo -- --port 5174
+```
 
 Pour construire la démo et prévisualiser le résultat de production :
 

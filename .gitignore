@@ -6,3 +6,4 @@ storybook-static/
 coverage/
 .DS_Store
 **/.storybook/storybook.lock
+**/debug-storybook.log
