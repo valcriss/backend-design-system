@@ -1,0 +1,113 @@
+{
+  "name": "UserMenu",
+  "summary": "Header account identity with an avatar and accessible actions menu.",
+  "props": {
+    "name": {
+      "type": "string",
+      "required": true,
+      "description": "User display name."
+    },
+    "subtitle": {
+      "type": "string",
+      "required": false,
+      "description": "Optional role, account or team label."
+    },
+    "avatarUrl": {
+      "type": "string",
+      "required": false,
+      "description": "Optional avatar image URL; falls back to initials if absent or unavailable."
+    },
+    "initials": {
+      "type": "string",
+      "required": false,
+      "description": "Optional explicit initials; otherwise derived from display name."
+    },
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": "Translated accessible account menu label."
+    },
+    "items": {
+      "type": "UserMenuItem[]",
+      "required": true,
+      "description": "Non-empty list with unique ids: { id: string; label: string; href?: string; icon?: UserMenuIcon; isDisabled?: boolean; variant?: secondary | danger }. Icons: user, gear, circle-info, arrow-right-from-bracket."
+    },
+    "onAction": {
+      "type": "function",
+      "signature": "(id: string) => void",
+      "required": false,
+      "description": "Invoked when the user chooses an action item. The application handles authentication and confirmation."
+    }
+  },
+  "states": [
+    "closed",
+    "open",
+    "image",
+    "initials",
+    "hovered",
+    "focus-visible",
+    "disabled item"
+  ],
+  "usage": {
+    "useWhen": [
+      "Identifying the signed-in user and exposing account actions in the application header."
+    ],
+    "avoidWhen": [
+      "Using as a real authentication provider.",
+      "Using for unrelated main navigation; use Sidebar."
+    ],
+    "rules": [
+      "Supply a real display name and translated menu/item labels.",
+      "Use href for navigation or onAction for application-owned actions.",
+      "Open profile, preferences and standalone account settings in a dedicated page (href) or a Dialog (onAction), not as an inline panel on the current unrelated page unless explicitly requested.",
+      "Reserve danger for actions that are destructive or end a session; confirm destructive operations in the caller."
+    ]
+  },
+  "accessibility": [
+    "React Aria provides menu keyboard navigation, focus restoration and Escape dismissal.",
+    "Decorative avatar is hidden from assistive technology; the trigger announces the user and menu."
+  ],
+  "related": [
+    "Sidebar",
+    "Button",
+    "Dialog"
+  ],
+  "category": "navigation",
+  "status": "stable",
+  "import": "import { UserMenu } from '@backoffice-ds/ui';",
+  "tokens": [
+    "--ds-border-width-thick",
+    "--ds-border-width-thin",
+    "--ds-color-action-disabled-text",
+    "--ds-color-action-ghost-hover",
+    "--ds-color-action-menu-hover",
+    "--ds-color-action-primary-default",
+    "--ds-color-action-primary-text",
+    "--ds-color-border-default",
+    "--ds-color-feedback-danger-bg",
+    "--ds-color-feedback-danger-text",
+    "--ds-color-focus-ring",
+    "--ds-color-surface-default",
+    "--ds-color-surface-overlay",
+    "--ds-color-text-primary",
+    "--ds-color-text-secondary",
+    "--ds-density-control-height",
+    "--ds-density-row-height",
+    "--ds-font-family-sans",
+    "--ds-font-size-sm",
+    "--ds-font-size-xs",
+    "--ds-font-weight-semibold",
+    "--ds-motion-duration-fast",
+    "--ds-motion-duration-normal",
+    "--ds-motion-easing-standard",
+    "--ds-radius-full",
+    "--ds-radius-lg",
+    "--ds-radius-md",
+    "--ds-space-0",
+    "--ds-space-1",
+    "--ds-space-10",
+    "--ds-space-12",
+    "--ds-space-2",
+    "--ds-space-3"
+  ]
+}

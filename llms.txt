@@ -7,7 +7,29 @@
 - [registry.json](registry.json): machine-readable index of tokens and components
 
 ## Components
+- [Autocomplete](packages/ui/src/autocomplete/autocomplete.contract.json): Text field offering suggestions while allowing free text. Guide: packages/ui/src/autocomplete/autocomplete.md. Examples: packages/ui/src/autocomplete/autocomplete.examples.tsx
+- [Badge](packages/ui/src/badge/badge.contract.json): Compact inline label indicating status or category. Guide: packages/ui/src/badge/badge.md. Examples: packages/ui/src/badge/badge.examples.tsx
+- [Breadcrumb](packages/ui/src/breadcrumb/breadcrumb.contract.json): Hierarchical navigation links with the current page identified. Guide: packages/ui/src/breadcrumb/breadcrumb.md. Examples: packages/ui/src/breadcrumb/breadcrumb.examples.tsx
 - [Button](packages/ui/src/button/button.contract.json): Triggers an action (save, delete, export...). Not for navigation to another page. Guide: packages/ui/src/button/button.md. Examples: packages/ui/src/button/button.examples.tsx
+- [Card](packages/ui/src/card/card.contract.json): Container for grouped content, with optional heading, footer and semantic accent. Guide: packages/ui/src/card/card.md. Examples: packages/ui/src/card/card.examples.tsx
+- [Checkbox](packages/ui/src/checkbox/checkbox.contract.json): A binary checkbox, optionally displaying an indeterminate state. Guide: packages/ui/src/checkbox/checkbox.md. Examples: packages/ui/src/checkbox/checkbox.examples.tsx
+- [Dialog](packages/ui/src/dialog/dialog.contract.json): Accessible modal dialog for record creation, editing and focused tasks. Guide: packages/ui/src/dialog/dialog.md. Examples: packages/ui/src/dialog/dialog.examples.tsx
+- [FileInput](packages/ui/src/file-input/file-input.contract.json): Native file picker for one or more local attachments. Guide: packages/ui/src/file-input/file-input.md. Examples: packages/ui/src/file-input/file-input.examples.tsx
+- [InfoPanel](packages/ui/src/info-panel/info-panel.contract.json): Information or contextual feedback area with an icon and semantic emphasis. Guide: packages/ui/src/info-panel/info-panel.md. Examples: packages/ui/src/info-panel/info-panel.examples.tsx
+- [NumberInput](packages/ui/src/number-input/number-input.contract.json): Numeric entry supporting empty values, bounds and a step. Guide: packages/ui/src/number-input/number-input.md. Examples: packages/ui/src/number-input/number-input.examples.tsx
+- [Pagination](packages/ui/src/pagination/pagination.contract.json): Previous and next navigation for a paginated data view. Guide: packages/ui/src/pagination/pagination.md. Examples: packages/ui/src/pagination/pagination.examples.tsx
+- [ProgressBar](packages/ui/src/progress-bar/progress-bar.contract.json): Read-only determinate or indeterminate progress of a task or operation. Guide: packages/ui/src/progress-bar/progress-bar.md. Examples: packages/ui/src/progress-bar/progress-bar.examples.tsx
+- [Radio](packages/ui/src/radio/radio.contract.json): A labeled group of mutually exclusive radio options. Guide: packages/ui/src/radio/radio.md. Examples: packages/ui/src/radio/radio.examples.tsx
+- [Search](packages/ui/src/search/search.contract.json): Search entry with a magnifying-glass icon and optional native clear affordance. Guide: packages/ui/src/search/search.md. Examples: packages/ui/src/search/search.examples.tsx
+- [Select](packages/ui/src/select/select.contract.json): Searchable single-selection field with a controlled option key. Guide: packages/ui/src/select/select.md. Examples: packages/ui/src/select/select.examples.tsx
+- [Sidebar](packages/ui/src/sidebar/sidebar.contract.json): Grouped, collapsible side navigation with a controlled active location. Guide: packages/ui/src/sidebar/sidebar.md. Examples: packages/ui/src/sidebar/sidebar.examples.tsx
+- [Slider](packages/ui/src/slider/slider.contract.json): A single-value slider for a bounded numeric range. Guide: packages/ui/src/slider/slider.md. Examples: packages/ui/src/slider/slider.examples.tsx
+- [Switch](packages/ui/src/switch/switch.contract.json): On/off switch for an immediately applied setting. Guide: packages/ui/src/switch/switch.md. Examples: packages/ui/src/switch/switch.examples.tsx
+- [Table](packages/ui/src/table/table.contract.json): Data table with explicit ready, loading, empty, error and forbidden states. Guide: packages/ui/src/table/table.md. Examples: packages/ui/src/table/table.examples.tsx
+- [Tags](packages/ui/src/tags/tags.contract.json): A labeled list of tags with optional remove actions and semantic variants. Guide: packages/ui/src/tags/tags.md. Examples: packages/ui/src/tags/tags.examples.tsx
+- [TextInput](packages/ui/src/text-input/text-input.contract.json): Single-line text entry with label, help and validation. Guide: packages/ui/src/text-input/text-input.md. Examples: packages/ui/src/text-input/text-input.examples.tsx
+- [Tooltip](packages/ui/src/tooltip/tooltip.contract.json): Short contextual help revealed when a button is hovered or focused. Guide: packages/ui/src/tooltip/tooltip.md. Examples: packages/ui/src/tooltip/tooltip.examples.tsx
+- [UserMenu](packages/ui/src/user-menu/user-menu.contract.json): Header account identity with an avatar and accessible actions menu. Guide: packages/ui/src/user-menu/user-menu.md. Examples: packages/ui/src/user-menu/user-menu.examples.tsx
 
 ## Tokens
 - Source: packages/tokens/src (DTCG JSON). Consumable list with values: registry.json > tokens.items

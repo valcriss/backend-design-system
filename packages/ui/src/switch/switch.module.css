@@ -1,0 +1,30 @@
+
+.root { display: grid; gap: var(--ds-space-2); color: var(--ds-color-text-primary); font-family: var(--ds-font-family-sans); font-size: var(--ds-font-size-sm); }
+.label { display: flex; align-items: center; gap: var(--ds-space-2); min-height: var(--ds-density-row-height); cursor: pointer; }
+.label[data-disabled], .label:has(input:disabled) { color: var(--ds-color-action-disabled-text); cursor: not-allowed; }
+.description { color: var(--ds-color-text-secondary); }
+.error { color: var(--ds-color-feedback-danger-text); }
+.input { accent-color: var(--ds-color-action-primary-default); width: var(--ds-space-4); height: var(--ds-space-4); margin: var(--ds-space-0); flex: none; }
+.input:focus-visible { outline: var(--ds-border-width-thick) solid var(--ds-color-focus-ring); outline-offset: var(--ds-space-1); }
+
+.track { display: flex; align-items: center; box-sizing: border-box; width: var(--ds-space-10); height: var(--ds-space-6); padding: var(--ds-space-1); border-radius: var(--ds-radius-full); background: var(--ds-color-border-strong); flex-shrink: 0; }
+.thumb { width: var(--ds-space-4); height: var(--ds-space-4); border-radius: var(--ds-radius-full); background: var(--ds-color-surface-default); flex-shrink: 0; margin-inline-start: 0; }
+.label[data-selected] .track { background: var(--ds-color-action-primary-default); }
+.label[data-selected] .thumb { background: var(--ds-color-action-primary-text); }
+.label[data-focus-visible] .track { outline: var(--ds-border-width-thick) solid var(--ds-color-focus-ring); outline-offset: var(--ds-space-1); }
+.label[data-disabled] .track { background: var(--ds-color-action-disabled-default); }
+
+.label[data-selected] .thumb { margin-inline-start: calc(var(--ds-space-10) - var(--ds-space-4) - var(--ds-space-1) * 2); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .track { transition: background-color var(--ds-motion-duration-fast) var(--ds-motion-easing-standard); }
+  .thumb { transition: margin-inline-start var(--ds-motion-duration-normal) var(--ds-motion-easing-standard), background-color var(--ds-motion-duration-fast) var(--ds-motion-easing-standard); }
+}
+
+.label[data-variant="danger"][data-selected]:not([data-disabled]) .track { background: var(--ds-color-action-danger-default); }
+.label[data-variant="danger"][data-selected]:not([data-disabled]) .thumb { background: var(--ds-color-action-danger-text); }
+.label[data-variant="warning"][data-selected]:not([data-disabled]) .track { background: var(--ds-color-action-warning-default); }
+.label[data-variant="warning"][data-selected]:not([data-disabled]) .thumb { background: var(--ds-color-action-warning-text); }
+.label[data-variant="secondary"][data-selected]:not([data-disabled]) .track { background: var(--ds-color-text-secondary); }
+.label[data-variant="secondary"][data-selected]:not([data-disabled]) .thumb { background: var(--ds-color-surface-default); }
+.label[data-disabled] .thumb { background: var(--ds-color-action-disabled-text); }

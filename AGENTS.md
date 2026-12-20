@@ -21,6 +21,10 @@ If a component or token is not in the registry, it does not exist. Do not invent
 - Every data view handles all states: loading, empty, error, forbidden. (Conventions will live in `conventions/`.)
 - User-facing text goes through the i18n layer in real screens. Literals appear only in examples.
 - Destructive actions require a confirmation step.
+- **Record creation and editing:** use the design system's `Dialog` to host the form by default. Only use an inline form, separate page or another presentation if the user explicitly requests it. Keep the underlying list or detail view in place, prefill existing record values when editing, and provide save and cancel actions. Cancel must not persist changes.
+- **Account, profile, preferences and standalone settings:** open a dedicated application page or a design system `Dialog`; never insert a settings/profile panel into an unrelated current page unless the user explicitly requests it. Prefer a modal for short settings and a dedicated page for complex or multi-section settings. Preserve the current page, filters and scroll context when using a modal. Immediately applied settings (such as theme and density) may take effect directly; use save/cancel for draft forms.
+- **Badges in columns:** when one badge per row represents the same field in a table, list or similar layout, align their left and right edges vertically and center their labels. Use `Badge` with `isFullWidth` in a shared column, letting the container determine the width; do not size each badge individually. Keep the default natural width for standalone badges, inline metadata and groups of unrelated badges.
+- **Motion:** use the component's built-in animations and motion tokens for interaction feedback; avoid adding decorative or repetitive page animations. Respect `prefers-reduced-motion` and never delay keyboard focus, input updates or important error feedback.
 
 ## Theming and density
 

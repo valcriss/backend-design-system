@@ -1,0 +1,88 @@
+{
+  "name": "Switch",
+  "category": "forms",
+  "status": "stable",
+  "summary": "On/off switch for an immediately applied setting.",
+  "import": "import { Switch } from '@backoffice-ds/ui';",
+  "props": {
+    "variant": {"type":"enum","values":["danger","warning","primary","secondary"],"required":false,"default":"primary","description":"Color of the track when on; off and disabled remain neutral."},
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": "Visible translated setting name."
+    },
+    "isSelected": {
+      "type": "boolean",
+      "required": true,
+      "description": "Controlled on/off state."
+    },
+    "onChange": {
+      "type": "function",
+      "signature": "(isSelected: boolean) => void",
+      "required": true,
+      "description": "Receives new on/off value."
+    },
+    "isDisabled": {
+      "type": "boolean",
+      "required": false,
+      "description": "Prevents changing the setting.",
+      "default": false
+    },
+    "name": {
+      "type": "string",
+      "required": false,
+      "description": "Form field name."
+    }
+  },
+  "states": [
+    "off",
+    "on",
+    "focused",
+    "disabled"
+  ],
+  "usage": {
+    "useWhen": [
+      "On/off switch for an immediately applied setting."
+    ],
+    "avoidWhen": [
+      "Do not use as a replacement for unrelated controls."
+    ],
+    "rules": [
+      "Use for a setting that changes immediately. Use Checkbox for form selections."
+    ]
+  },
+  "accessibility": [
+    "React Aria exposes switch semantics and checked state."
+  ],
+  "tokens": [
+    "--ds-border-width-thick",
+    "--ds-color-action-danger-default",
+    "--ds-color-action-danger-text",
+    "--ds-color-action-disabled-default",
+    "--ds-color-action-disabled-text",
+    "--ds-color-action-primary-default",
+    "--ds-color-action-primary-text",
+    "--ds-color-action-warning-default",
+    "--ds-color-action-warning-text",
+    "--ds-color-border-strong",
+    "--ds-color-feedback-danger-text",
+    "--ds-color-focus-ring",
+    "--ds-color-surface-default",
+    "--ds-color-text-primary",
+    "--ds-color-text-secondary",
+    "--ds-density-row-height",
+    "--ds-font-family-sans",
+    "--ds-font-size-sm",
+    "--ds-motion-duration-fast",
+    "--ds-motion-duration-normal",
+    "--ds-motion-easing-standard",
+    "--ds-radius-full",
+    "--ds-space-0",
+    "--ds-space-1",
+    "--ds-space-10",
+    "--ds-space-2",
+    "--ds-space-4",
+    "--ds-space-6"
+  ],
+  "related": []
+}

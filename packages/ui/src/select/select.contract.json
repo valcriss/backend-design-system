@@ -1,0 +1,141 @@
+{
+  "name": "Select",
+  "category": "forms",
+  "status": "stable",
+  "summary": "Searchable single-selection field with a controlled option key.",
+  "import": "import { Select } from '@backoffice-ds/ui';",
+  "props": {
+    "variant": {"type":"enum","values":["danger","warning","primary","secondary"],"required":false,"default":"primary","description":"Semantic highlight for the selected option; field validation remains independent."},
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": "Visible, translated field label."
+    },
+    "name": {
+      "type": "string",
+      "required": false,
+      "description": "HTML form field name."
+    },
+    "description": {
+      "type": "string",
+      "required": false,
+      "description": "Optional help linked to the field."
+    },
+    "error": {
+      "type": "string",
+      "required": false,
+      "description": "Validation message; marks the field invalid."
+    },
+    "isDisabled": {
+      "type": "boolean",
+      "required": false,
+      "description": "Prevents editing.",
+      "default": false
+    },
+    "isRequired": {
+      "type": "boolean",
+      "required": false,
+      "description": "Marks the field required.",
+      "default": false
+    },
+    "toggleLabel": {
+      "type": "string",
+      "required": true,
+      "description": "Translated accessible label for opening the options."
+    },
+    "emptyMessage": {
+      "type": "string",
+      "required": true,
+      "description": "Translated message when no option matches."
+    },
+    "placeholder": {
+      "type": "string",
+      "required": false,
+      "description": "Optional input hint."
+    },
+    "value": {
+      "type": "string | null",
+      "required": true,
+      "description": "Selected option id or null."
+    },
+    "onChange": {
+      "type": "function",
+      "signature": "(value: string | null) => void",
+      "required": true,
+      "description": "Receives the selected option id or null."
+    },
+    "options": {
+      "type": "SelectOption[]",
+      "required": true,
+      "description": "Options with unique id and translated label."
+    }
+  },
+  "states": [
+    "default",
+    "focused",
+    "disabled",
+    "invalid",
+    "required",
+    "open",
+    "no matches"
+  ],
+  "usage": {
+    "useWhen": [
+      "Searchable single-selection field with a controlled option key."
+    ],
+    "avoidWhen": [
+      "Do not use as a replacement for unrelated controls."
+    ],
+    "rules": [
+      "Provide a translated visible label.",
+      "Use error to communicate validation; do not rely on color alone.",
+      "Use density tokens; never resize the control in product code.",
+      "Use option ids for data and translated labels for display. Free text is not a valid selection."
+    ]
+  },
+  "accessibility": [
+    "React Aria combobox provides keyboard filtering and selection with announced options."
+  ],
+  "tokens": [
+    "--ds-border-width-thick",
+    "--ds-border-width-thin",
+    "--ds-color-action-danger-default",
+    "--ds-color-action-disabled-default",
+    "--ds-color-action-disabled-text",
+    "--ds-color-action-ghost-hover",
+    "--ds-color-action-secondary-default",
+    "--ds-color-action-secondary-hover",
+    "--ds-color-action-secondary-text",
+    "--ds-color-border-default",
+    "--ds-color-border-strong",
+    "--ds-color-feedback-danger-bg",
+    "--ds-color-feedback-danger-text",
+    "--ds-color-feedback-info-bg",
+    "--ds-color-feedback-info-text",
+    "--ds-color-feedback-warning-bg",
+    "--ds-color-focus-ring",
+    "--ds-color-surface-default",
+    "--ds-color-surface-overlay",
+    "--ds-color-surface-subtle",
+    "--ds-color-text-primary",
+    "--ds-color-text-secondary",
+    "--ds-density-control-font-size",
+    "--ds-density-control-height",
+    "--ds-density-control-padding-x",
+    "--ds-density-row-height",
+    "--ds-font-family-sans",
+    "--ds-font-size-sm",
+    "--ds-font-weight-medium",
+    "--ds-motion-duration-fast",
+    "--ds-motion-duration-normal",
+    "--ds-motion-easing-standard",
+    "--ds-radius-md",
+    "--ds-radius-sm",
+    "--ds-space-0",
+    "--ds-space-1",
+    "--ds-space-12",
+    "--ds-space-2",
+    "--ds-space-3"
+  ],
+  "related": []
+}

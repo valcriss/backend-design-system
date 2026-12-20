@@ -1,0 +1,16 @@
+
+.field { display: grid; gap: var(--ds-space-1); min-width: 0; font-family: var(--ds-font-family-sans); font-size: var(--ds-font-size-sm); color: var(--ds-color-text-primary); }
+.label { font-weight: var(--ds-font-weight-medium); }
+.control { box-sizing: border-box; width: 100%; min-width: 0; height: var(--ds-density-control-height); padding-inline: var(--ds-density-control-padding-x); border: var(--ds-border-width-thin) solid var(--ds-color-border-strong); border-radius: var(--ds-radius-md); font: inherit; font-size: var(--ds-density-control-font-size); background: var(--ds-color-surface-default); color: var(--ds-color-text-primary); }
+.control:focus-visible { outline: var(--ds-border-width-thick) solid var(--ds-color-focus-ring); outline-offset: var(--ds-space-0); }
+.control:disabled { background: var(--ds-color-action-disabled-default); color: var(--ds-color-action-disabled-text); cursor: not-allowed; }
+.control[aria-invalid="true"], .field[data-invalid] .control { border-color: var(--ds-color-action-danger-default); }
+.description { color: var(--ds-color-text-secondary); }
+.error { color: var(--ds-color-feedback-danger-text); }
+
+.header { display: flex; align-items: center; justify-content: space-between; }
+.control { accent-color: var(--ds-color-action-primary-default); padding: 0; border: 0; cursor: pointer; }
+
+.field[data-variant="danger"] .control:not(:disabled) { accent-color: var(--ds-color-action-danger-default); }
+.field[data-variant="warning"] .control:not(:disabled) { accent-color: var(--ds-color-action-warning-default); }
+.field[data-variant="secondary"] .control:not(:disabled) { accent-color: var(--ds-color-text-secondary); }

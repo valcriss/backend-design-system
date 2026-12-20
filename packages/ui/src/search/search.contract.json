@@ -1,0 +1,92 @@
+{
+  "name": "Search",
+  "category": "forms",
+  "status": "stable",
+  "summary": "Search entry with a magnifying-glass icon and optional native clear affordance.",
+  "import": "import { Search } from '@backoffice-ds/ui';",
+  "props": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": "Visible, translated field label."
+    },
+    "name": {
+      "type": "string",
+      "required": false,
+      "description": "HTML form field name."
+    },
+    "description": {
+      "type": "string",
+      "required": false,
+      "description": "Optional help linked to the field."
+    },
+    "isDisabled": {
+      "type": "boolean",
+      "required": false,
+      "description": "Prevents editing.",
+      "default": false
+    },
+    "value": {
+      "type": "string",
+      "required": true,
+      "description": "Controlled query."
+    },
+    "onChange": {
+      "type": "function",
+      "signature": "(value: string) => void",
+      "required": true,
+      "description": "Receives the current query."
+    },
+    "placeholder": {
+      "type": "string",
+      "required": false,
+      "description": "Optional search hint."
+    }
+  },
+  "states": [
+    "default",
+    "focused",
+    "disabled"
+  ],
+  "usage": {
+    "useWhen": [
+      "Search entry with a magnifying-glass icon and optional native clear affordance."
+    ],
+    "avoidWhen": [
+      "Do not use as a replacement for unrelated controls."
+    ],
+    "rules": [
+      "Use a visible translated label.",
+      "Debounce server requests in the product when needed."
+    ]
+  },
+  "accessibility": [
+    "The label identifies the input; helper and error messages are associated with it.",
+    "Native or React Aria keyboard interaction and visible focus are preserved."
+  ],
+  "tokens": [
+    "--ds-border-width-thick",
+    "--ds-border-width-thin",
+    "--ds-color-action-danger-default",
+    "--ds-color-action-disabled-default",
+    "--ds-color-action-disabled-text",
+    "--ds-color-border-strong",
+    "--ds-color-feedback-danger-text",
+    "--ds-color-focus-ring",
+    "--ds-color-surface-default",
+    "--ds-color-text-primary",
+    "--ds-color-text-secondary",
+    "--ds-density-control-font-size",
+    "--ds-density-control-height",
+    "--ds-density-control-padding-x",
+    "--ds-font-family-sans",
+    "--ds-font-size-sm",
+    "--ds-font-weight-medium",
+    "--ds-motion-duration-fast",
+    "--ds-motion-easing-standard",
+    "--ds-radius-md",
+    "--ds-space-0",
+    "--ds-space-1"
+  ],
+  "related": []
+}

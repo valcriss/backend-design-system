@@ -44,6 +44,7 @@ const preview: Preview = {
   initialGlobals: { theme: 'light', density: 'default' },
   parameters: {
     layout: 'padded',
+    controls: { expanded: true, sort: 'requiredFirst' },
     // The page background comes from tokens, not from Storybook's backgrounds addon.
     backgrounds: { disabled: true },
     a11y: { test: 'todo' },

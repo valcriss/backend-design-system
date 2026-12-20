@@ -1,0 +1,43 @@
+{
+  "name": "Dialog",
+  "category": "overlays",
+  "status": "stable",
+  "summary": "Accessible modal dialog for record creation, editing and focused tasks.",
+  "import": "import { Dialog } from '@backoffice-ds/ui';",
+  "props": {
+    "title": { "type": "string", "required": true, "description": "Translated visible title identifying the task." },
+    "closeLabel": { "type": "string", "required": true, "description": "Translated accessible label for the close button." },
+    "isOpen": { "type": "boolean", "required": true, "description": "Controlled visibility." },
+    "onClose": { "type": "function", "signature": "() => void", "required": true, "description": "Requests closing via the close button or Escape; the caller discards or confirms unsaved changes as appropriate." },
+    "size": { "type": "enum", "values": ["small", "medium", "large"], "default": "medium", "required": false, "description": "Preferred dialog width; all sizes adapt to the viewport." },
+    "children": { "type": "ReactNode", "required": true, "description": "Dialog contents, including the form and its save/cancel buttons when applicable." }
+  },
+  "states": ["closed", "open", "scrollable"],
+  "usage": {
+    "useWhen": ["Creating or editing a record by default.", "A focused task requires a modal context."],
+    "avoidWhen": ["The user explicitly requests a separate page or inline form.", "Displaying non-interactive status feedback; use InfoPanel."],
+    "rules": ["Keep the list or detail in place behind the dialog.", "Prefill edit forms and include save and cancel actions; cancel never persists drafts.", "Close after successful save; keep the dialog open on validation or submission errors.", "Outside clicks do not dismiss this dialog; the application owns changes and confirmation."]
+  },
+  "accessibility": ["React Aria supplies modal semantics, title association, focus containment, focus restoration and Escape dismissal.", "The close button has a translated accessible label; long content scrolls within the dialog."],
+  "tokens": [
+    "--ds-border-width-thin",
+    "--ds-color-border-default",
+    "--ds-color-surface-overlay",
+    "--ds-color-surface-scrim",
+    "--ds-color-text-primary",
+    "--ds-font-family-sans",
+    "--ds-font-size-md",
+    "--ds-font-size-xl",
+    "--ds-font-weight-semibold",
+    "--ds-motion-duration-fast",
+    "--ds-motion-duration-normal",
+    "--ds-motion-easing-standard",
+    "--ds-radius-lg",
+    "--ds-space-1",
+    "--ds-space-12",
+    "--ds-space-3",
+    "--ds-space-4",
+    "--ds-space-6"
+  ],
+  "related": ["Button", "TextInput", "InfoPanel"]
+}

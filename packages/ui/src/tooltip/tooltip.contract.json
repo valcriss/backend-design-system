@@ -1,0 +1,85 @@
+{
+  "name": "Tooltip",
+  "category": "display",
+  "status": "stable",
+  "summary": "Short contextual help revealed when a button is hovered or focused.",
+  "import": "import { Tooltip } from '@backoffice-ds/ui';",
+  "props": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": "Translated accessible trigger label."
+    },
+    "content": {
+      "type": "string",
+      "required": true,
+      "description": "Short translated tooltip text."
+    },
+    "children": {
+      "type": "ReactNode",
+      "required": false,
+      "description": "Optional visible trigger content; defaults to an information icon."
+    },
+    "placement": {
+      "type": "enum",
+      "values": [
+        "top",
+        "bottom",
+        "left",
+        "right"
+      ],
+      "required": false,
+      "description": "Preferred tooltip placement.",
+      "default": "top"
+    },
+    "onPress": {
+      "type": "function",
+      "signature": "() => void",
+      "required": false,
+      "description": "Optional action for the trigger button."
+    }
+  },
+  "states": [
+    "closed",
+    "open",
+    "focused"
+  ],
+  "usage": {
+    "useWhen": [
+      "Short contextual help revealed when a button is hovered or focused."
+    ],
+    "avoidWhen": [
+      "Do not use as a replacement for unrelated controls."
+    ],
+    "rules": [
+      "Never put interactive content in a tooltip.",
+      "Essential instructions should be visible without a tooltip."
+    ]
+  },
+  "accessibility": [
+    "React Aria connects tooltip and trigger; discoverable by keyboard focus and hover."
+  ],
+  "tokens": [
+    "--ds-border-width-thick",
+    "--ds-border-width-thin",
+    "--ds-color-action-ghost-hover",
+    "--ds-color-action-ghost-text",
+    "--ds-color-border-strong",
+    "--ds-color-focus-ring",
+    "--ds-color-surface-overlay",
+    "--ds-color-text-primary",
+    "--ds-density-control-font-size",
+    "--ds-density-control-height",
+    "--ds-density-control-padding-x",
+    "--ds-font-family-sans",
+    "--ds-font-size-sm",
+    "--ds-motion-duration-fast",
+    "--ds-motion-easing-standard",
+    "--ds-radius-md",
+    "--ds-space-1",
+    "--ds-space-12",
+    "--ds-space-2",
+    "--ds-space-3"
+  ],
+  "related": []
+}

@@ -1,0 +1,114 @@
+{
+  "name": "Checkbox",
+  "category": "forms",
+  "status": "stable",
+  "summary": "A binary checkbox, optionally displaying an indeterminate state.",
+  "import": "import { Checkbox } from '@backoffice-ds/ui';",
+  "props": {
+    "variant": {"type":"enum","values":["danger","warning","primary","secondary"],"required":false,"default":"primary","description":"Color of checked or indeterminate selection, independent of validation and disabled states."},
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": "Visible, translated field label."
+    },
+    "name": {
+      "type": "string",
+      "required": false,
+      "description": "HTML form field name."
+    },
+    "description": {
+      "type": "string",
+      "required": false,
+      "description": "Optional help linked to the field."
+    },
+    "error": {
+      "type": "string",
+      "required": false,
+      "description": "Validation message; marks the field invalid."
+    },
+    "isDisabled": {
+      "type": "boolean",
+      "required": false,
+      "description": "Prevents editing.",
+      "default": false
+    },
+    "isRequired": {
+      "type": "boolean",
+      "required": false,
+      "description": "Marks the field required.",
+      "default": false
+    },
+    "isSelected": {
+      "type": "boolean",
+      "required": true,
+      "description": "Controlled checked state."
+    },
+    "onChange": {
+      "type": "function",
+      "signature": "(isSelected: boolean) => void",
+      "required": true,
+      "description": "Receives the updated checked state."
+    },
+    "isIndeterminate": {
+      "type": "boolean",
+      "required": false,
+      "description": "Represents partial selection.",
+      "default": false
+    }
+  },
+  "states": [
+    "default",
+    "focused",
+    "disabled",
+    "invalid",
+    "required",
+    "selected",
+    "indeterminate"
+  ],
+  "usage": {
+    "useWhen": [
+      "A binary checkbox, optionally displaying an indeterminate state."
+    ],
+    "avoidWhen": [
+      "Do not use as a replacement for unrelated controls."
+    ],
+    "rules": [
+      "Provide a translated visible label.",
+      "Use error to communicate validation; do not rely on color alone.",
+      "Use density tokens; never resize the control in product code."
+    ]
+  },
+  "accessibility": [
+    "React Aria provides checkbox semantics, mixed state and keyboard activation."
+  ],
+  "tokens": [
+    "--ds-border-width-thick",
+    "--ds-border-width-thin",
+    "--ds-color-action-danger-default",
+    "--ds-color-action-danger-text",
+    "--ds-color-action-disabled-default",
+    "--ds-color-action-disabled-text",
+    "--ds-color-action-primary-default",
+    "--ds-color-action-primary-text",
+    "--ds-color-action-warning-default",
+    "--ds-color-action-warning-text",
+    "--ds-color-border-strong",
+    "--ds-color-border-default",
+    "--ds-color-feedback-danger-text",
+    "--ds-color-focus-ring",
+    "--ds-color-surface-default",
+    "--ds-color-text-primary",
+    "--ds-color-text-secondary",
+    "--ds-density-row-height",
+    "--ds-font-family-sans",
+    "--ds-font-size-sm",
+    "--ds-motion-duration-fast",
+    "--ds-motion-easing-standard",
+    "--ds-radius-sm",
+    "--ds-space-0",
+    "--ds-space-1",
+    "--ds-space-2",
+    "--ds-space-4"
+  ],
+  "related": []
+}

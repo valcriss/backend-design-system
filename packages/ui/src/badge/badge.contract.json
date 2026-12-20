@@ -1,0 +1,74 @@
+{
+  "name": "Badge",
+  "category": "display",
+  "status": "stable",
+  "summary": "Compact inline label indicating status or category.",
+  "import": "import { Badge } from '@backoffice-ds/ui';",
+  "props": {
+    "variant": {
+      "type": "enum",
+      "values": [
+        "danger",
+        "warning",
+        "primary",
+        "secondary"
+      ],
+      "required": false,
+      "description": "Semantic emphasis; choose based on meaning, never color alone.",
+      "default": "secondary"
+    },
+    "children": {
+      "type": "ReactNode",
+      "required": true,
+      "description": "Translated status or category label."
+    },
+    "isFullWidth": {
+      "type": "boolean",
+      "required": false,
+      "default": false,
+      "description": "Fill the available column width and center the label. Use for comparable badges stacked vertically in tables or lists."
+    }
+  },
+  "states": [
+    "danger",
+    "warning",
+    "primary",
+    "secondary"
+  ],
+  "usage": {
+    "useWhen": [
+      "Compact inline label indicating status or category."
+    ],
+    "avoidWhen": [
+      "Do not use as a replacement for unrelated controls."
+    ],
+    "rules": [
+      "Use semantic variants for meaning, never decorative color alone.",
+      "Always communicate status in translated text.",
+      "Use isFullWidth for the same status field across rows of a shared table or layout column, so badge edges align and labels are centered. Keep natural width outside that context."
+    ]
+  },
+  "accessibility": [
+    "Uses text, not color alone, to describe the status."
+  ],
+  "tokens": [
+    "--ds-color-feedback-danger-bg",
+    "--ds-color-feedback-danger-text",
+    "--ds-color-feedback-info-bg",
+    "--ds-color-feedback-info-text",
+    "--ds-color-feedback-warning-bg",
+    "--ds-color-feedback-warning-text",
+    "--ds-color-surface-subtle",
+    "--ds-color-text-secondary",
+    "--ds-font-family-sans",
+    "--ds-font-line-height-tight",
+    "--ds-font-size-xs",
+    "--ds-font-weight-medium",
+    "--ds-motion-duration-fast",
+    "--ds-motion-easing-standard",
+    "--ds-radius-full",
+    "--ds-space-1",
+    "--ds-space-2"
+  ],
+  "related": []
+}

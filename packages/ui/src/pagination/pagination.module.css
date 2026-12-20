@@ -1,0 +1,12 @@
+
+.nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--ds-space-3); font-family: var(--ds-font-family-sans); font-size: var(--ds-font-size-sm); color: var(--ds-color-text-secondary); }
+.actions { display: flex; gap: var(--ds-space-2); }
+.button { display: inline-flex; align-items: center; justify-content: center; height: var(--ds-density-control-height); padding-inline: var(--ds-density-control-padding-x); border: var(--ds-border-width-thin) solid var(--ds-color-action-secondary-border); border-radius: var(--ds-radius-md); background: var(--ds-color-action-secondary-default); color: var(--ds-color-action-secondary-text); font-size: var(--ds-density-control-font-size); cursor: pointer; }
+.button[data-hovered] { background: var(--ds-color-action-secondary-hover); }
+.button[data-focus-visible] { outline: var(--ds-border-width-thick) solid var(--ds-color-focus-ring); outline-offset: var(--ds-space-1); }
+.button[data-disabled] { color: var(--ds-color-action-disabled-text); background: var(--ds-color-action-disabled-default); cursor: not-allowed; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .button { transition: background-color var(--ds-motion-duration-fast) var(--ds-motion-easing-standard), color var(--ds-motion-duration-fast) var(--ds-motion-easing-standard), border-color var(--ds-motion-duration-fast) var(--ds-motion-easing-standard), transform var(--ds-motion-duration-fast) var(--ds-motion-easing-standard); }
+  .button[data-pressed]:not([data-disabled]) { transform: scale(0.96); }
+}

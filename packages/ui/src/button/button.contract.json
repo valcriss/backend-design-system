@@ -7,10 +7,10 @@
   "props": {
     "variant": {
       "type": "enum",
-      "values": ["primary", "secondary", "ghost", "danger"],
+      "values": ["primary", "secondary", "ghost", "danger", "warning"],
       "default": "secondary",
       "required": false,
-      "description": "Visual weight. primary = the single main action of a region; secondary = other actions; ghost = low emphasis (toolbars, table rows); danger = destructive action."
+      "description": "Visual weight. primary = the single main action of a region; secondary = other actions; ghost = low emphasis (toolbars, table rows); danger = destructive action; warning = action requiring special attention."
     },
     "isDisabled": {
       "type": "boolean",
@@ -91,6 +91,10 @@
     "--ds-color-action-secondary-default",
     "--ds-color-action-secondary-hover",
     "--ds-color-action-secondary-text",
+    "--ds-color-action-warning-active",
+    "--ds-color-action-warning-default",
+    "--ds-color-action-warning-hover",
+    "--ds-color-action-warning-text",
     "--ds-color-focus-ring",
     "--ds-density-control-font-size",
     "--ds-density-control-gap",
@@ -100,6 +104,7 @@
     "--ds-font-line-height-tight",
     "--ds-font-weight-medium",
     "--ds-motion-duration-fast",
+    "--ds-motion-duration-normal",
     "--ds-motion-easing-standard",
     "--ds-radius-full",
     "--ds-radius-md"

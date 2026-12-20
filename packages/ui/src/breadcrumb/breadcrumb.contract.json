@@ -1,0 +1,54 @@
+{
+  "name": "Breadcrumb",
+  "category": "navigation",
+  "status": "stable",
+  "summary": "Hierarchical navigation links with the current page identified.",
+  "import": "import { Breadcrumb } from '@backoffice-ds/ui';",
+  "props": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": "Translated accessible navigation label."
+    },
+    "items": {
+      "type": "BreadcrumbItem[]",
+      "required": true,
+      "description": "Ordered items; the final item is the current page."
+    }
+  },
+  "states": [
+    "default",
+    "current",
+    "focused"
+  ],
+  "usage": {
+    "useWhen": [
+      "Hierarchical navigation links with the current page identified."
+    ],
+    "avoidWhen": [
+      "Do not use as a replacement for unrelated controls."
+    ],
+    "rules": [
+      "Use real href values for navigable ancestors. Last item is the current page."
+    ]
+  },
+  "accessibility": [
+    "Uses landmark navigation, ordered list and aria-current=page."
+  ],
+  "tokens": [
+    "--ds-border-width-thick",
+    "--ds-color-focus-ring",
+    "--ds-color-text-link",
+    "--ds-color-text-primary",
+    "--ds-color-text-secondary",
+    "--ds-font-family-sans",
+    "--ds-font-size-sm",
+    "--ds-font-size-xs",
+    "--ds-font-weight-medium",
+    "--ds-motion-duration-fast",
+    "--ds-motion-easing-standard",
+    "--ds-space-1",
+    "--ds-space-2"
+  ],
+  "related": []
+}

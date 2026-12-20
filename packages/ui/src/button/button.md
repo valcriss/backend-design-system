@@ -10,6 +10,7 @@ Triggers an action. Contract: [button.contract.json](./button.contract.json). Ex
 | Any other action of equal importance | `secondary` (default) |
 | Toolbars, table row actions, cancel | `ghost` |
 | Delete, revoke, refund, anything hard to undo | `danger` + confirmation |
+| An action that requires attention without being inherently destructive | `warning` |
 
 ## Do
 

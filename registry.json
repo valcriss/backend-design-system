@@ -48,6 +48,17 @@
         }
       },
       {
+        "path": "color.surface.scrim",
+        "cssVar": "--ds-color-surface-scrim",
+        "type": "color",
+        "tier": "semantic",
+        "value": "#0d1117",
+        "variants": {
+          "dark": "#0d1117"
+        },
+        "description": "Base color for the dimming backdrop behind a modal dialog."
+      },
+      {
         "path": "color.border.default",
         "cssVar": "--ds-color-border-default",
         "type": "color",
@@ -122,9 +133,9 @@
         "cssVar": "--ds-color-action-primary-default",
         "type": "color",
         "tier": "semantic",
-        "value": "#1f5fe0",
+        "value": "#5d80ef",
         "variants": {
-          "dark": "#6b97ff"
+          "dark": "#5d80ef"
         }
       },
       {
@@ -132,9 +143,9 @@
         "cssVar": "--ds-color-action-primary-hover",
         "type": "color",
         "tier": "semantic",
-        "value": "#1a4fb8",
+        "value": "#6485f0",
         "variants": {
-          "dark": "#94b6ff"
+          "dark": "#6b89ef"
         }
       },
       {
@@ -142,9 +153,9 @@
         "cssVar": "--ds-color-action-primary-active",
         "type": "color",
         "tier": "semantic",
-        "value": "#163f92",
+        "value": "#6b89ef",
         "variants": {
-          "dark": "#bcd2ff"
+          "dark": "#7d9af3"
         }
       },
       {
@@ -238,13 +249,24 @@
         }
       },
       {
+        "path": "color.action.menu.hover",
+        "cssVar": "--ds-color-action-menu-hover",
+        "type": "color",
+        "tier": "semantic",
+        "value": "#f7f8fa",
+        "variants": {
+          "dark": "#3b4452"
+        },
+        "description": "Subtle highlight for hovered or focused menu entries."
+      },
+      {
         "path": "color.action.danger.default",
         "cssVar": "--ds-color-action-danger-default",
         "type": "color",
         "tier": "semantic",
-        "value": "#c8312d",
+        "value": "#da4c61",
         "variants": {
-          "dark": "#e86a65"
+          "dark": "#da4c61"
         }
       },
       {
@@ -252,9 +274,9 @@
         "cssVar": "--ds-color-action-danger-hover",
         "type": "color",
         "tier": "semantic",
-        "value": "#a32623",
+        "value": "#df576b",
         "variants": {
-          "dark": "#ee8c87"
+          "dark": "#e36377"
         }
       },
       {
@@ -262,14 +284,54 @@
         "cssVar": "--ds-color-action-danger-active",
         "type": "color",
         "tier": "semantic",
-        "value": "#801d1b",
+        "value": "#e36377",
         "variants": {
-          "dark": "#f5b3b0"
+          "dark": "#eb8192"
         }
       },
       {
         "path": "color.action.danger.text",
         "cssVar": "--ds-color-action-danger-text",
+        "type": "color",
+        "tier": "semantic",
+        "value": "#ffffff",
+        "variants": {
+          "dark": "#0d1117"
+        }
+      },
+      {
+        "path": "color.action.warning.default",
+        "cssVar": "--ds-color-action-warning-default",
+        "type": "color",
+        "tier": "semantic",
+        "value": "#e2a137",
+        "variants": {
+          "dark": "#e2a137"
+        }
+      },
+      {
+        "path": "color.action.warning.hover",
+        "cssVar": "--ds-color-action-warning-hover",
+        "type": "color",
+        "tier": "semantic",
+        "value": "#d6952e",
+        "variants": {
+          "dark": "#eab350"
+        }
+      },
+      {
+        "path": "color.action.warning.active",
+        "cssVar": "--ds-color-action-warning-active",
+        "type": "color",
+        "tier": "semantic",
+        "value": "#c88a27",
+        "variants": {
+          "dark": "#f0c77e"
+        }
+      },
+      {
+        "path": "color.action.warning.text",
+        "cssVar": "--ds-color-action-warning-text",
         "type": "color",
         "tier": "semantic",
         "value": "#ffffff",
@@ -332,7 +394,7 @@
         "cssVar": "--ds-color-feedback-warning-bg",
         "type": "color",
         "tier": "semantic",
-        "value": "#fff6e0",
+        "value": "#faf0df",
         "variants": {
           "dark": "#4d2f00"
         }
@@ -342,9 +404,9 @@
         "cssVar": "--ds-color-feedback-warning-text",
         "type": "color",
         "tier": "semantic",
-        "value": "#7a4a00",
+        "value": "#e2a137",
         "variants": {
-          "dark": "#ffe9b3"
+          "dark": "#f4d5a0"
         }
       },
       {
@@ -362,7 +424,7 @@
         "cssVar": "--ds-color-feedback-danger-text",
         "type": "color",
         "tier": "semantic",
-        "value": "#801d1b",
+        "value": "#da4c61",
         "variants": {
           "dark": "#fad7d5"
         }
@@ -681,6 +743,45 @@
   },
   "components": [
     {
+      "name": "Autocomplete",
+      "category": "forms",
+      "status": "stable",
+      "summary": "Text field offering suggestions while allowing free text.",
+      "import": "import { Autocomplete } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/autocomplete/autocomplete.contract.json",
+        "guide": "packages/ui/src/autocomplete/autocomplete.md",
+        "examples": "packages/ui/src/autocomplete/autocomplete.examples.tsx",
+        "source": "packages/ui/src/autocomplete/autocomplete.tsx"
+      }
+    },
+    {
+      "name": "Badge",
+      "category": "display",
+      "status": "stable",
+      "summary": "Compact inline label indicating status or category.",
+      "import": "import { Badge } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/badge/badge.contract.json",
+        "guide": "packages/ui/src/badge/badge.md",
+        "examples": "packages/ui/src/badge/badge.examples.tsx",
+        "source": "packages/ui/src/badge/badge.tsx"
+      }
+    },
+    {
+      "name": "Breadcrumb",
+      "category": "navigation",
+      "status": "stable",
+      "summary": "Hierarchical navigation links with the current page identified.",
+      "import": "import { Breadcrumb } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/breadcrumb/breadcrumb.contract.json",
+        "guide": "packages/ui/src/breadcrumb/breadcrumb.md",
+        "examples": "packages/ui/src/breadcrumb/breadcrumb.examples.tsx",
+        "source": "packages/ui/src/breadcrumb/breadcrumb.tsx"
+      }
+    },
+    {
       "name": "Button",
       "category": "foundations",
       "status": "stable",
@@ -691,6 +792,253 @@
         "guide": "packages/ui/src/button/button.md",
         "examples": "packages/ui/src/button/button.examples.tsx",
         "source": "packages/ui/src/button/button.tsx"
+      }
+    },
+    {
+      "name": "Card",
+      "category": "display",
+      "status": "stable",
+      "summary": "Container for grouped content, with optional heading, footer and semantic accent.",
+      "import": "import { Card } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/card/card.contract.json",
+        "guide": "packages/ui/src/card/card.md",
+        "examples": "packages/ui/src/card/card.examples.tsx",
+        "source": "packages/ui/src/card/card.tsx"
+      }
+    },
+    {
+      "name": "Checkbox",
+      "category": "forms",
+      "status": "stable",
+      "summary": "A binary checkbox, optionally displaying an indeterminate state.",
+      "import": "import { Checkbox } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/checkbox/checkbox.contract.json",
+        "guide": "packages/ui/src/checkbox/checkbox.md",
+        "examples": "packages/ui/src/checkbox/checkbox.examples.tsx",
+        "source": "packages/ui/src/checkbox/checkbox.tsx"
+      }
+    },
+    {
+      "name": "Dialog",
+      "category": "overlays",
+      "status": "stable",
+      "summary": "Accessible modal dialog for record creation, editing and focused tasks.",
+      "import": "import { Dialog } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/dialog/dialog.contract.json",
+        "guide": "packages/ui/src/dialog/dialog.md",
+        "examples": "packages/ui/src/dialog/dialog.examples.tsx",
+        "source": "packages/ui/src/dialog/dialog.tsx"
+      }
+    },
+    {
+      "name": "FileInput",
+      "category": "forms",
+      "status": "stable",
+      "summary": "Native file picker for one or more local attachments.",
+      "import": "import { FileInput } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/file-input/file-input.contract.json",
+        "guide": "packages/ui/src/file-input/file-input.md",
+        "examples": "packages/ui/src/file-input/file-input.examples.tsx",
+        "source": "packages/ui/src/file-input/file-input.tsx"
+      }
+    },
+    {
+      "name": "InfoPanel",
+      "category": "display",
+      "status": "stable",
+      "summary": "Information or contextual feedback area with an icon and semantic emphasis.",
+      "import": "import { InfoPanel } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/info-panel/info-panel.contract.json",
+        "guide": "packages/ui/src/info-panel/info-panel.md",
+        "examples": "packages/ui/src/info-panel/info-panel.examples.tsx",
+        "source": "packages/ui/src/info-panel/info-panel.tsx"
+      }
+    },
+    {
+      "name": "NumberInput",
+      "category": "forms",
+      "status": "stable",
+      "summary": "Numeric entry supporting empty values, bounds and a step.",
+      "import": "import { NumberInput } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/number-input/number-input.contract.json",
+        "guide": "packages/ui/src/number-input/number-input.md",
+        "examples": "packages/ui/src/number-input/number-input.examples.tsx",
+        "source": "packages/ui/src/number-input/number-input.tsx"
+      }
+    },
+    {
+      "name": "Pagination",
+      "category": "navigation",
+      "status": "stable",
+      "summary": "Previous and next navigation for a paginated data view.",
+      "import": "import { Pagination } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/pagination/pagination.contract.json",
+        "guide": "packages/ui/src/pagination/pagination.md",
+        "examples": "packages/ui/src/pagination/pagination.examples.tsx",
+        "source": "packages/ui/src/pagination/pagination.tsx"
+      }
+    },
+    {
+      "name": "ProgressBar",
+      "category": "display",
+      "status": "stable",
+      "summary": "Read-only determinate or indeterminate progress of a task or operation.",
+      "import": "import { ProgressBar } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/progress-bar/progress-bar.contract.json",
+        "guide": "packages/ui/src/progress-bar/progress-bar.md",
+        "examples": "packages/ui/src/progress-bar/progress-bar.examples.tsx",
+        "source": "packages/ui/src/progress-bar/progress-bar.tsx"
+      }
+    },
+    {
+      "name": "Radio",
+      "category": "forms",
+      "status": "stable",
+      "summary": "A labeled group of mutually exclusive radio options.",
+      "import": "import { Radio } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/radio/radio.contract.json",
+        "guide": "packages/ui/src/radio/radio.md",
+        "examples": "packages/ui/src/radio/radio.examples.tsx",
+        "source": "packages/ui/src/radio/radio.tsx"
+      }
+    },
+    {
+      "name": "Search",
+      "category": "forms",
+      "status": "stable",
+      "summary": "Search entry with a magnifying-glass icon and optional native clear affordance.",
+      "import": "import { Search } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/search/search.contract.json",
+        "guide": "packages/ui/src/search/search.md",
+        "examples": "packages/ui/src/search/search.examples.tsx",
+        "source": "packages/ui/src/search/search.tsx"
+      }
+    },
+    {
+      "name": "Select",
+      "category": "forms",
+      "status": "stable",
+      "summary": "Searchable single-selection field with a controlled option key.",
+      "import": "import { Select } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/select/select.contract.json",
+        "guide": "packages/ui/src/select/select.md",
+        "examples": "packages/ui/src/select/select.examples.tsx",
+        "source": "packages/ui/src/select/select.tsx"
+      }
+    },
+    {
+      "name": "Sidebar",
+      "category": "navigation",
+      "status": "stable",
+      "summary": "Grouped, collapsible side navigation with a controlled active location.",
+      "import": "import { Sidebar } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/sidebar/sidebar.contract.json",
+        "guide": "packages/ui/src/sidebar/sidebar.md",
+        "examples": "packages/ui/src/sidebar/sidebar.examples.tsx",
+        "source": "packages/ui/src/sidebar/sidebar.tsx"
+      }
+    },
+    {
+      "name": "Slider",
+      "category": "forms",
+      "status": "stable",
+      "summary": "A single-value slider for a bounded numeric range.",
+      "import": "import { Slider } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/slider/slider.contract.json",
+        "guide": "packages/ui/src/slider/slider.md",
+        "examples": "packages/ui/src/slider/slider.examples.tsx",
+        "source": "packages/ui/src/slider/slider.tsx"
+      }
+    },
+    {
+      "name": "Switch",
+      "category": "forms",
+      "status": "stable",
+      "summary": "On/off switch for an immediately applied setting.",
+      "import": "import { Switch } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/switch/switch.contract.json",
+        "guide": "packages/ui/src/switch/switch.md",
+        "examples": "packages/ui/src/switch/switch.examples.tsx",
+        "source": "packages/ui/src/switch/switch.tsx"
+      }
+    },
+    {
+      "name": "Table",
+      "category": "data",
+      "status": "stable",
+      "summary": "Data table with explicit ready, loading, empty, error and forbidden states.",
+      "import": "import { Table } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/table/table.contract.json",
+        "guide": "packages/ui/src/table/table.md",
+        "examples": "packages/ui/src/table/table.examples.tsx",
+        "source": "packages/ui/src/table/table.tsx"
+      }
+    },
+    {
+      "name": "Tags",
+      "category": "display",
+      "status": "stable",
+      "summary": "A labeled list of tags with optional remove actions and semantic variants.",
+      "import": "import { Tags } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/tags/tags.contract.json",
+        "guide": "packages/ui/src/tags/tags.md",
+        "examples": "packages/ui/src/tags/tags.examples.tsx",
+        "source": "packages/ui/src/tags/tags.tsx"
+      }
+    },
+    {
+      "name": "TextInput",
+      "category": "forms",
+      "status": "stable",
+      "summary": "Single-line text entry with label, help and validation.",
+      "import": "import { TextInput } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/text-input/text-input.contract.json",
+        "guide": "packages/ui/src/text-input/text-input.md",
+        "examples": "packages/ui/src/text-input/text-input.examples.tsx",
+        "source": "packages/ui/src/text-input/text-input.tsx"
+      }
+    },
+    {
+      "name": "Tooltip",
+      "category": "display",
+      "status": "stable",
+      "summary": "Short contextual help revealed when a button is hovered or focused.",
+      "import": "import { Tooltip } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/tooltip/tooltip.contract.json",
+        "guide": "packages/ui/src/tooltip/tooltip.md",
+        "examples": "packages/ui/src/tooltip/tooltip.examples.tsx",
+        "source": "packages/ui/src/tooltip/tooltip.tsx"
+      }
+    },
+    {
+      "name": "UserMenu",
+      "category": "navigation",
+      "status": "stable",
+      "summary": "Header account identity with an avatar and accessible actions menu.",
+      "import": "import { UserMenu } from '@backoffice-ds/ui';",
+      "files": {
+        "contract": "packages/ui/src/user-menu/user-menu.contract.json",
+        "guide": "packages/ui/src/user-menu/user-menu.md",
+        "examples": "packages/ui/src/user-menu/user-menu.examples.tsx",
+        "source": "packages/ui/src/user-menu/user-menu.tsx"
       }
     }
   ]

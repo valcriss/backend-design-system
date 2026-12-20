@@ -9,7 +9,7 @@ import styles from './button.module.css';
  * react-aria-components is an implementation detail and is intentionally not exposed.
  */
 export interface ButtonProps {
-  variant?: 'primary' | 'secondary' | 'ghost' | 'danger';
+  variant?: 'primary' | 'secondary' | 'ghost' | 'danger' | 'warning';
   isDisabled?: boolean;
   isPending?: boolean;
   type?: 'button' | 'submit' | 'reset';

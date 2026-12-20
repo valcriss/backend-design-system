@@ -1,0 +1,141 @@
+{
+  "name": "Autocomplete",
+  "category": "forms",
+  "status": "stable",
+  "summary": "Text field offering suggestions while allowing free text.",
+  "import": "import { Autocomplete } from '@backoffice-ds/ui';",
+  "props": {
+    "variant": {"type":"enum","values":["danger","warning","primary","secondary"],"required":false,"default":"primary","description":"Semantic highlight for selected suggestions; field validation remains independent."},
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": "Visible, translated field label."
+    },
+    "name": {
+      "type": "string",
+      "required": false,
+      "description": "HTML form field name."
+    },
+    "description": {
+      "type": "string",
+      "required": false,
+      "description": "Optional help linked to the field."
+    },
+    "error": {
+      "type": "string",
+      "required": false,
+      "description": "Validation message; marks the field invalid."
+    },
+    "isDisabled": {
+      "type": "boolean",
+      "required": false,
+      "description": "Prevents editing.",
+      "default": false
+    },
+    "isRequired": {
+      "type": "boolean",
+      "required": false,
+      "description": "Marks the field required.",
+      "default": false
+    },
+    "toggleLabel": {
+      "type": "string",
+      "required": true,
+      "description": "Translated accessible label for opening the options."
+    },
+    "emptyMessage": {
+      "type": "string",
+      "required": true,
+      "description": "Translated message when no option matches."
+    },
+    "placeholder": {
+      "type": "string",
+      "required": false,
+      "description": "Optional input hint."
+    },
+    "value": {
+      "type": "string",
+      "required": true,
+      "description": "Controlled input text."
+    },
+    "onChange": {
+      "type": "function",
+      "signature": "(value: string) => void",
+      "required": true,
+      "description": "Receives typed or selected text."
+    },
+    "suggestions": {
+      "type": "string[]",
+      "required": true,
+      "description": "Unique suggestion strings."
+    }
+  },
+  "states": [
+    "default",
+    "focused",
+    "disabled",
+    "invalid",
+    "required",
+    "open",
+    "no matches"
+  ],
+  "usage": {
+    "useWhen": [
+      "Text field offering suggestions while allowing free text."
+    ],
+    "avoidWhen": [
+      "Do not use as a replacement for unrelated controls."
+    ],
+    "rules": [
+      "Provide a translated visible label.",
+      "Use error to communicate validation; do not rely on color alone.",
+      "Use density tokens; never resize the control in product code.",
+      "Suggestions are optional; free text remains valid."
+    ]
+  },
+  "accessibility": [
+    "React Aria combobox handles arrows, Enter, Escape, focus and screen reader announcement."
+  ],
+  "tokens": [
+    "--ds-border-width-thick",
+    "--ds-border-width-thin",
+    "--ds-color-action-danger-default",
+    "--ds-color-action-disabled-default",
+    "--ds-color-action-disabled-text",
+    "--ds-color-action-ghost-hover",
+    "--ds-color-action-secondary-default",
+    "--ds-color-action-secondary-hover",
+    "--ds-color-action-secondary-text",
+    "--ds-color-border-default",
+    "--ds-color-border-strong",
+    "--ds-color-feedback-danger-bg",
+    "--ds-color-feedback-danger-text",
+    "--ds-color-feedback-info-bg",
+    "--ds-color-feedback-info-text",
+    "--ds-color-feedback-warning-bg",
+    "--ds-color-focus-ring",
+    "--ds-color-surface-default",
+    "--ds-color-surface-overlay",
+    "--ds-color-surface-subtle",
+    "--ds-color-text-primary",
+    "--ds-color-text-secondary",
+    "--ds-density-control-font-size",
+    "--ds-density-control-height",
+    "--ds-density-control-padding-x",
+    "--ds-density-row-height",
+    "--ds-font-family-sans",
+    "--ds-font-size-sm",
+    "--ds-font-weight-medium",
+    "--ds-motion-duration-fast",
+    "--ds-motion-duration-normal",
+    "--ds-motion-easing-standard",
+    "--ds-radius-md",
+    "--ds-radius-sm",
+    "--ds-space-0",
+    "--ds-space-1",
+    "--ds-space-12",
+    "--ds-space-2",
+    "--ds-space-3"
+  ],
+  "related": []
+}

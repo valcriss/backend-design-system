@@ -1,0 +1,52 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: var(--ds-space-4);
+  box-sizing: border-box;
+  background: color-mix(in srgb, var(--ds-color-surface-scrim) 48%, transparent);
+}
+
+.modal { max-width: 100%; min-width: 0; }
+.dialog {
+  display: flex;
+  flex-direction: column;
+  width: min(calc(100dvw - var(--ds-space-4) * 2), calc(var(--ds-space-12) * 12));
+  max-width: 100%;
+  max-height: calc(100dvh - var(--ds-space-4) * 2);
+  box-sizing: border-box;
+  border: var(--ds-border-width-thin) solid var(--ds-color-border-default);
+  border-radius: var(--ds-radius-lg);
+  background: var(--ds-color-surface-overlay);
+  color: var(--ds-color-text-primary);
+  font-family: var(--ds-font-family-sans);
+  font-size: var(--ds-font-size-md);
+  outline: none;
+  overflow: hidden;
+}
+.small { width: min(calc(100dvw - var(--ds-space-4) * 2), calc(var(--ds-space-12) * 8)); }
+.medium { width: min(calc(100dvw - var(--ds-space-4) * 2), calc(var(--ds-space-12) * 12)); }
+.large { width: min(calc(100dvw - var(--ds-space-4) * 2), calc(var(--ds-space-12) * 18)); }
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  gap: var(--ds-space-3);
+  padding: var(--ds-space-4) var(--ds-space-6);
+  border-bottom: var(--ds-border-width-thin) solid var(--ds-color-border-default);
+}
+.title { margin: 0; font-size: var(--ds-font-size-xl); font-weight: var(--ds-font-weight-semibold); overflow-wrap: anywhere; min-width: 0; }
+.body { min-height: 0; overflow: auto; padding: var(--ds-space-6); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .overlay[data-entering] { animation: backdrop-in var(--ds-motion-duration-normal) var(--ds-motion-easing-standard) both; }
+  .overlay[data-exiting] { animation: backdrop-out var(--ds-motion-duration-fast) var(--ds-motion-easing-standard) both; }
+  .modal[data-entering] { animation: dialog-in var(--ds-motion-duration-normal) var(--ds-motion-easing-standard) both; }
+  .modal[data-exiting] { animation: dialog-out var(--ds-motion-duration-fast) var(--ds-motion-easing-standard) both; pointer-events: none; }
+  @keyframes backdrop-in { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes backdrop-out { from { opacity: 1; } to { opacity: 0; } }
+  @keyframes dialog-in { from { transform: translateY(var(--ds-space-3)) scale(0.985); } to { transform: translateY(0) scale(1); } }
+  @keyframes dialog-out { from { transform: translateY(0); } to { transform: translateY(var(--ds-space-1)); } }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "ProgressBar",
+  "category": "display",
+  "status": "stable",
+  "summary": "Read-only determinate or indeterminate progress of a task or operation.",
+  "import": "import { ProgressBar } from '@backoffice-ds/ui';",
+  "props": {
+    "label": { "type": "string", "required": true, "description": "Translated accessible name identifying the task, even when the visible label is hidden." },
+    "value": { "type": "number", "required": false, "default": 0, "description": "Progress as a percentage from 0 to 100; clamped to this range and ignored when indeterminate." },
+    "variant": { "type": "enum", "values": ["danger", "warning", "primary", "secondary"], "required": false, "default": "primary", "description": "Semantic emphasis. Do not rely on color alone to convey an error or warning." },
+    "isIndeterminate": { "type": "boolean", "required": false, "default": false, "description": "Show ongoing activity when the actual progress is unknown, without a numeric value." },
+    "showLabel": { "type": "boolean", "required": false, "default": true, "description": "Show the visible label. The accessible name remains present when false." },
+    "showValue": { "type": "boolean", "required": false, "default": true, "description": "Show the formatted percentage when progress is known." }
+  },
+  "states": ["empty", "in progress", "complete", "indeterminate", "danger", "warning", "primary", "secondary"],
+  "usage": {
+    "useWhen": ["Showing measured completion of a task.", "Showing ongoing activity where completion is not measurable."],
+    "avoidWhen": ["Editing a numeric value; use Slider.", "Representing an unrelated status rather than progress; use Badge."],
+    "rules": ["Use real progress values, never invent a percentage for an unknown operation.", "Use isIndeterminate when progress is unknown, not when it is simply zero.", "Provide a translated label; include visible status text for danger or warning where needed.", "Width follows the parent and height follows density tokens."]
+  },
+  "accessibility": ["React Aria exposes progressbar semantics with the accessible name and percentage, omitting aria-valuenow for indeterminate progress.", "Progress is read-only and does not add a keyboard tab stop.", "Animation respects prefers-reduced-motion; indeterminate mode keeps a static segment when motion is reduced."],
+  "tokens": ["--ds-border-width-thin", "--ds-color-action-danger-default", "--ds-color-action-primary-default", "--ds-color-border-default", "--ds-color-feedback-warning-text", "--ds-color-surface-subtle", "--ds-color-text-primary", "--ds-color-text-secondary", "--ds-density-control-height", "--ds-font-family-sans", "--ds-font-size-sm", "--ds-font-weight-medium", "--ds-motion-duration-fast", "--ds-motion-duration-normal", "--ds-motion-easing-standard", "--ds-radius-full", "--ds-space-1", "--ds-space-2"],
+  "related": ["Slider", "Badge", "InfoPanel"]
+}

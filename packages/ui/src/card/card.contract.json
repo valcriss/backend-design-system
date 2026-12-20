@@ -1,0 +1,77 @@
+{
+  "name": "Card",
+  "category": "display",
+  "status": "stable",
+  "summary": "Container for grouped content, with optional heading, footer and semantic accent.",
+  "import": "import { Card } from '@backoffice-ds/ui';",
+  "props": {
+    "variant": {
+      "type": "enum",
+      "values": [
+        "danger",
+        "warning",
+        "primary",
+        "secondary"
+      ],
+      "required": false,
+      "description": "Semantic emphasis; choose based on meaning, never color alone.",
+      "default": "secondary"
+    },
+    "title": {
+      "type": "string",
+      "required": false,
+      "description": "Optional translated title."
+    },
+    "children": {
+      "type": "ReactNode",
+      "required": true,
+      "description": "Card content."
+    },
+    "footer": {
+      "type": "ReactNode",
+      "required": false,
+      "description": "Optional footer actions or metadata."
+    }
+  },
+  "states": [
+    "danger",
+    "warning",
+    "primary",
+    "secondary"
+  ],
+  "usage": {
+    "useWhen": [
+      "Container for grouped content, with optional heading, footer and semantic accent."
+    ],
+    "avoidWhen": [
+      "Do not use as a replacement for unrelated controls."
+    ],
+    "rules": [
+      "Use for a meaningful group of related data.",
+      "Do not make the entire card interactive; use a dedicated link or button."
+    ]
+  },
+  "accessibility": [
+    "Content and actions retain their semantic roles and focus order."
+  ],
+  "tokens": [
+    "--ds-border-width-thick",
+    "--ds-border-width-thin",
+    "--ds-color-action-danger-default",
+    "--ds-color-action-primary-default",
+    "--ds-color-border-default",
+    "--ds-color-feedback-warning-text",
+    "--ds-color-surface-raised",
+    "--ds-color-text-primary",
+    "--ds-font-family-sans",
+    "--ds-font-size-lg",
+    "--ds-font-weight-semibold",
+    "--ds-motion-duration-fast",
+    "--ds-motion-easing-standard",
+    "--ds-radius-lg",
+    "--ds-space-2",
+    "--ds-space-3",
+    "--ds-space-4"
+  ],
+  "related": []
+}

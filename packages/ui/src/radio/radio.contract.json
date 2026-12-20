@@ -1,0 +1,104 @@
+{
+  "name": "Radio",
+  "category": "forms",
+  "status": "stable",
+  "summary": "A labeled group of mutually exclusive radio options.",
+  "import": "import { Radio } from '@backoffice-ds/ui';",
+  "props": {
+    "variant": {"type":"enum","values":["danger","warning","primary","secondary"],"required":false,"default":"primary","description":"Accent color of selected radio options; does not change validation."},
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": "Visible, translated field label."
+    },
+    "name": {
+      "type": "string",
+      "required": false,
+      "description": "HTML form field name."
+    },
+    "description": {
+      "type": "string",
+      "required": false,
+      "description": "Optional help linked to the field."
+    },
+    "error": {
+      "type": "string",
+      "required": false,
+      "description": "Validation message; marks the field invalid."
+    },
+    "isDisabled": {
+      "type": "boolean",
+      "required": false,
+      "description": "Prevents editing.",
+      "default": false
+    },
+    "isRequired": {
+      "type": "boolean",
+      "required": false,
+      "description": "Marks the field required.",
+      "default": false
+    },
+    "value": {
+      "type": "string | null",
+      "required": true,
+      "description": "Selected option id or null."
+    },
+    "onChange": {
+      "type": "function",
+      "signature": "(value: string) => void",
+      "required": true,
+      "description": "Receives selected option id."
+    },
+    "options": {
+      "type": "RadioOption[]",
+      "required": true,
+      "description": "Options with unique value, label and optional isDisabled."
+    }
+  },
+  "states": [
+    "default",
+    "focused",
+    "disabled",
+    "invalid",
+    "required",
+    "selected"
+  ],
+  "usage": {
+    "useWhen": [
+      "A labeled group of mutually exclusive radio options."
+    ],
+    "avoidWhen": [
+      "Do not use as a replacement for unrelated controls."
+    ],
+    "rules": [
+      "Provide a translated visible label.",
+      "Use error to communicate validation; do not rely on color alone.",
+      "Use density tokens; never resize the control in product code."
+    ]
+  },
+  "accessibility": [
+    "Native fieldset, legend and same-name radio controls enable arrow-key selection."
+  ],
+  "tokens": [
+    "--ds-border-width-thick",
+    "--ds-color-action-danger-default",
+    "--ds-color-action-disabled-text",
+    "--ds-color-action-primary-default",
+    "--ds-color-action-warning-default",
+    "--ds-color-feedback-danger-text",
+    "--ds-color-focus-ring",
+    "--ds-color-text-primary",
+    "--ds-color-text-secondary",
+    "--ds-density-row-height",
+    "--ds-font-family-sans",
+    "--ds-font-size-sm",
+    "--ds-font-weight-medium",
+    "--ds-motion-duration-fast",
+    "--ds-motion-easing-standard",
+    "--ds-space-0",
+    "--ds-space-1",
+    "--ds-space-2",
+    "--ds-space-4"
+  ],
+  "related": []
+}

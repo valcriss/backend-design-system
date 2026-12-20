@@ -39,6 +39,12 @@ Dans la barre d'outils de Storybook :
 - **Theme** : clair ou sombre (`data-theme` sur `<html>`).
 - **Density** : compact, default ou comfortable (`data-density` sur `<html>`).
 
+### Tester les propriétés des composants
+
+Chaque composant possède une story **Playground**. Dans l'onglet **Controls** ou dans la page **Docs**, modifiez directement ses propriétés : variantes, textes, valeurs, états désactivés/requis, listes et données. L'aperçu se met à jour immédiatement. Pour les champs contrôlés, les interactions dans l'aperçu mettent également à jour les valeurs des contrôles. Les callbacks sont consultables dans **Actions**.
+
+Les contrôles sont définis à partir des contrats des composants ; les stories de comparaison de variantes et les exemples restent fixes.
+
 ### Rechargement des tokens pendant le développement
 
 Les stories se rechargent à chaud quand vous modifiez un composant. Pour que les changements de tokens (`packages/tokens/src`) soient aussi pris en compte, lancez dans un second terminal :
@@ -55,10 +61,34 @@ pnpm --filter @backoffice-ds/storybook build
 
 Le résultat est dans `apps/storybook/storybook-static`.
 
+## Lancer la démo backoffice en local
+
+La démo (`apps/demo`) est une application React/Vite autonome qui consomme les packages du design system. Elle présente une navigation latérale repliable, un menu utilisateur avec avatar et une liste de demandes fictives avec recherche, filtre, pagination, détail, formulaires de création et de modification dans des boîtes de dialogue, et actions de validation/suppression. Le menu utilisateur ouvre le profil fictif et les préférences (thème, densité et mode maintenance simulé) dans des dialogues, sans quitter la page courante. La démo ne nécessite pas de backend.
+
+Les composants sont documentés dans Storybook et dans leurs contrats. Les icônes intégrées proviennent de Font Awesome Free 6.7.2 ([attribution](packages/ui/src/internal/FONT-AWESOME.md)).
+
+Depuis la racine du dépôt :
+
+```powershell
+pnpm install
+pnpm demo
+```
+
+La commande `pnpm demo` construit automatiquement les dépendances du design system via Turbo, puis lance Vite. Ouvrir <http://localhost:5173>.
+
+Pour construire la démo et prévisualiser le résultat de production :
+
+```powershell
+pnpm exec turbo run build --filter=@backoffice-ds/demo
+pnpm --filter @backoffice-ds/demo preview
+```
+
+Ouvrir <http://localhost:4173>. Les modifications des données fictives restent en mémoire et sont réinitialisées au rechargement.
+
 ## Autres commandes
 
 ```powershell
-pnpm build         # tokens, ui, storybook
+pnpm build         # tokens, ui, storybook, demo
 pnpm test          # tests unitaires, accessibilité, contrats
 pnpm typecheck
 pnpm lint          # eslint + stylelint (interdit les valeurs brutes dans le CSS des composants)
@@ -71,6 +101,7 @@ pnpm registry      # régénère registry.json et llms.txt
 packages/tokens    tokens DTCG -> variables CSS + tokens.json
 packages/ui        composants (contrat, exemples, tests, stories)
 apps/storybook     atelier pour les humains
+apps/demo          exemple autonome de backoffice React
 scripts/           génération du registre
 ```
 

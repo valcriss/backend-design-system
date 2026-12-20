@@ -1,0 +1,13 @@
+
+.trigger { display: inline-flex; align-items: center; justify-content: center; height: var(--ds-density-control-height); padding-inline: var(--ds-density-control-padding-x); border: 0; border-radius: var(--ds-radius-md); color: var(--ds-color-action-ghost-text); background: transparent; font-family: var(--ds-font-family-sans); font-size: var(--ds-density-control-font-size); cursor: pointer; }
+.trigger[data-hovered] { background: var(--ds-color-action-ghost-hover); }
+.trigger[data-focus-visible] { outline: var(--ds-border-width-thick) solid var(--ds-color-focus-ring); outline-offset: var(--ds-space-1); }
+.tooltip { padding: var(--ds-space-2) var(--ds-space-3); max-width: calc(var(--ds-space-12) * 5); background: var(--ds-color-surface-overlay); color: var(--ds-color-text-primary); border: var(--ds-border-width-thin) solid var(--ds-color-border-strong); border-radius: var(--ds-radius-md); font-family: var(--ds-font-family-sans); font-size: var(--ds-font-size-sm); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .trigger { transition: background-color var(--ds-motion-duration-fast) var(--ds-motion-easing-standard); }
+  .tooltip[data-entering] { animation: tooltip-in var(--ds-motion-duration-fast) var(--ds-motion-easing-standard) both; }
+  .tooltip[data-exiting] { animation: tooltip-out var(--ds-motion-duration-fast) var(--ds-motion-easing-standard) both; }
+  @keyframes tooltip-in { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes tooltip-out { from { opacity: 1; } to { opacity: 0; } }
+}

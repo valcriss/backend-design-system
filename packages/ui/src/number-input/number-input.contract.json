@@ -1,0 +1,118 @@
+{
+  "name": "NumberInput",
+  "category": "forms",
+  "status": "stable",
+  "summary": "Numeric entry supporting empty values, bounds and a step.",
+  "import": "import { NumberInput } from '@backoffice-ds/ui';",
+  "props": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": "Visible, translated field label."
+    },
+    "name": {
+      "type": "string",
+      "required": false,
+      "description": "HTML form field name."
+    },
+    "description": {
+      "type": "string",
+      "required": false,
+      "description": "Optional help linked to the field."
+    },
+    "error": {
+      "type": "string",
+      "required": false,
+      "description": "Validation message; marks the field invalid."
+    },
+    "isDisabled": {
+      "type": "boolean",
+      "required": false,
+      "description": "Prevents editing.",
+      "default": false
+    },
+    "isRequired": {
+      "type": "boolean",
+      "required": false,
+      "description": "Marks the field required.",
+      "default": false
+    },
+    "value": {
+      "type": "number | null",
+      "required": true,
+      "description": "Controlled numeric value; null is empty."
+    },
+    "onChange": {
+      "type": "function",
+      "signature": "(value: number | null) => void",
+      "required": true,
+      "description": "Receives a number, or null if cleared."
+    },
+    "min": {
+      "type": "number",
+      "required": false,
+      "description": "Minimum accepted value."
+    },
+    "max": {
+      "type": "number",
+      "required": false,
+      "description": "Maximum accepted value."
+    },
+    "step": {
+      "type": "number",
+      "required": false,
+      "description": "Numeric step.",
+      "default": 1
+    }
+  },
+  "states": [
+    "default",
+    "focused",
+    "disabled",
+    "invalid",
+    "required"
+  ],
+  "usage": {
+    "useWhen": [
+      "Numeric entry supporting empty values, bounds and a step."
+    ],
+    "avoidWhen": [
+      "Do not use as a replacement for unrelated controls."
+    ],
+    "rules": [
+      "Provide a translated visible label.",
+      "Use error to communicate validation; do not rely on color alone.",
+      "Use density tokens; never resize the control in product code.",
+      "Validate business constraints before saving."
+    ]
+  },
+  "accessibility": [
+    "The label identifies the input; helper and error messages are associated with it.",
+    "Native or React Aria keyboard interaction and visible focus are preserved."
+  ],
+  "tokens": [
+    "--ds-border-width-thick",
+    "--ds-border-width-thin",
+    "--ds-color-action-danger-default",
+    "--ds-color-action-disabled-default",
+    "--ds-color-action-disabled-text",
+    "--ds-color-border-strong",
+    "--ds-color-feedback-danger-text",
+    "--ds-color-focus-ring",
+    "--ds-color-surface-default",
+    "--ds-color-text-primary",
+    "--ds-color-text-secondary",
+    "--ds-density-control-font-size",
+    "--ds-density-control-height",
+    "--ds-density-control-padding-x",
+    "--ds-font-family-sans",
+    "--ds-font-size-sm",
+    "--ds-font-weight-medium",
+    "--ds-motion-duration-fast",
+    "--ds-motion-easing-standard",
+    "--ds-radius-md",
+    "--ds-space-0",
+    "--ds-space-1"
+  ],
+  "related": []
+}

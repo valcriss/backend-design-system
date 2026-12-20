@@ -1,0 +1,96 @@
+{
+  "name": "Table",
+  "category": "data",
+  "status": "stable",
+  "summary": "Data table with explicit ready, loading, empty, error and forbidden states.",
+  "import": "import { Table } from '@backoffice-ds/ui';",
+  "props": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": "Accessible table name."
+    },
+    "columns": {
+      "type": "TableColumn[]",
+      "required": true,
+      "description": "Ordered column definitions with unique ids."
+    },
+    "rows": {
+      "type": "TableRow[]",
+      "required": true,
+      "description": "Data rows with unique ids and cells keyed by column id."
+    },
+    "state": {
+      "type": "enum",
+      "values": [
+        "ready",
+        "loading",
+        "empty",
+        "error",
+        "forbidden"
+      ],
+      "required": false,
+      "description": "Current data loading state.",
+      "default": "ready"
+    },
+    "messages": {
+      "type": "TableMessages",
+      "required": true,
+      "description": "Translated messages for non-ready states."
+    },
+    "stateAction": {
+      "type": "ReactNode",
+      "required": false,
+      "description": "Optional recovery action for the empty or error state."
+    }
+  },
+  "states": [
+    "ready",
+    "loading",
+    "empty",
+    "error",
+    "forbidden"
+  ],
+  "usage": {
+    "useWhen": [
+      "Data table with explicit ready, loading, empty, error and forbidden states."
+    ],
+    "avoidWhen": [
+      "Do not use as a replacement for unrelated controls."
+    ],
+    "rules": [
+      "Provide column labels, row ids and localized state messages.",
+      "Do not render data in loading, error or forbidden states.",
+      "Use Button for row actions; destructive actions require confirmation.",
+      "Use Badge with isFullWidth for a column of comparable status badges to align both edges vertically and center labels."
+    ]
+  },
+  "accessibility": [
+    "Native table semantics, column headers, optional row headers and announced states."
+  ],
+  "tokens": [
+    "--ds-border-width-thick",
+    "--ds-border-width-thin",
+    "--ds-color-action-primary-default",
+    "--ds-color-border-default",
+    "--ds-color-surface-default",
+    "--ds-color-surface-subtle",
+    "--ds-color-text-primary",
+    "--ds-color-text-secondary",
+    "--ds-density-row-height",
+    "--ds-font-family-sans",
+    "--ds-font-size-sm",
+    "--ds-font-weight-medium",
+    "--ds-motion-duration-fast",
+    "--ds-motion-duration-normal",
+    "--ds-motion-easing-standard",
+    "--ds-radius-full",
+    "--ds-radius-lg",
+    "--ds-space-1",
+    "--ds-space-12",
+    "--ds-space-3",
+    "--ds-space-4",
+    "--ds-space-5"
+  ],
+  "related": []
+}

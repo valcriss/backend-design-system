@@ -1,0 +1,42 @@
+
+.field { display: grid; gap: var(--ds-space-1); min-width: 0; font-family: var(--ds-font-family-sans); font-size: var(--ds-font-size-sm); color: var(--ds-color-text-primary); }
+.label { font-weight: var(--ds-font-weight-medium); }
+.control { box-sizing: border-box; width: 100%; min-width: 0; height: var(--ds-density-control-height); padding-inline: var(--ds-density-control-padding-x); border: var(--ds-border-width-thin) solid var(--ds-color-border-strong); border-radius: var(--ds-radius-md); font: inherit; font-size: var(--ds-density-control-font-size); background: var(--ds-color-surface-default); color: var(--ds-color-text-primary); }
+.control:focus-visible { outline: var(--ds-border-width-thick) solid var(--ds-color-focus-ring); outline-offset: var(--ds-space-0); }
+.control:disabled { background: var(--ds-color-action-disabled-default); color: var(--ds-color-action-disabled-text); cursor: not-allowed; }
+.control[aria-invalid="true"], .field[data-invalid] .control { border-color: var(--ds-color-action-danger-default); }
+.description { color: var(--ds-color-text-secondary); }
+.error { color: var(--ds-color-feedback-danger-text); }
+
+.group { display: flex; align-items: center; }
+.group .control { border-start-end-radius: 0; border-end-end-radius: 0; }
+.trigger { display: inline-flex; align-items: center; justify-content: center; height: var(--ds-density-control-height); padding-inline: var(--ds-density-control-padding-x); border: var(--ds-border-width-thin) solid var(--ds-color-border-strong); border-inline-start: 0; border-start-end-radius: var(--ds-radius-md); border-end-end-radius: var(--ds-radius-md); background: var(--ds-color-action-secondary-default); color: var(--ds-color-action-secondary-text); cursor: pointer; }
+.trigger[data-focus-visible] { outline: var(--ds-border-width-thick) solid var(--ds-color-focus-ring); }
+.trigger[data-disabled] { color: var(--ds-color-action-disabled-text); background: var(--ds-color-action-disabled-default); cursor: not-allowed; }
+.popover { box-sizing: border-box; max-height: calc(var(--ds-space-12) * 5); overflow: auto; border: var(--ds-border-width-thin) solid var(--ds-color-border-default); border-radius: var(--ds-radius-md); background: var(--ds-color-surface-overlay); color: var(--ds-color-text-primary); font-family: var(--ds-font-family-sans); font-size: var(--ds-font-size-sm); padding: var(--ds-space-1); }
+.list { outline: none; }
+.option { padding: var(--ds-space-2) var(--ds-space-3); min-height: var(--ds-density-row-height); box-sizing: border-box; display: block; align-content: center; overflow-wrap: anywhere; border-radius: var(--ds-radius-sm); cursor: pointer; }
+.option[data-focused], .option[data-hovered] { background: var(--ds-color-action-ghost-hover); }
+.option[data-selected] { background: var(--ds-color-feedback-info-bg); color: var(--ds-color-feedback-info-text); font-weight: var(--ds-font-weight-medium); }
+.empty { padding: var(--ds-space-3); color: var(--ds-color-text-secondary); overflow-wrap: anywhere; }
+
+.field:not([data-invalid]) .control:not(:disabled):not([aria-invalid="true"]):hover { border-color: var(--ds-color-text-secondary); }
+
+.trigger[data-hovered]:not([data-disabled]) { background-color: var(--ds-color-action-secondary-hover); }
+.field[data-open] .trigger > svg { transform: rotate(180deg); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .control { transition: background-color var(--ds-motion-duration-fast) var(--ds-motion-easing-standard), color var(--ds-motion-duration-fast) var(--ds-motion-easing-standard), border-color var(--ds-motion-duration-fast) var(--ds-motion-easing-standard); }
+  .trigger, .option { transition: background-color var(--ds-motion-duration-fast) var(--ds-motion-easing-standard), color var(--ds-motion-duration-fast) var(--ds-motion-easing-standard), border-color var(--ds-motion-duration-fast) var(--ds-motion-easing-standard); }
+  .trigger > svg { transition: transform var(--ds-motion-duration-normal) var(--ds-motion-easing-standard); }
+  .popover[data-entering] { animation: reveal var(--ds-motion-duration-normal) var(--ds-motion-easing-standard) both; }
+  .popover[data-entering][data-placement="top"] { animation-name: reveal-top; }
+  .popover[data-exiting] { animation: conceal var(--ds-motion-duration-fast) var(--ds-motion-easing-standard) both; pointer-events: none; }
+  @keyframes reveal { from { opacity: 0; transform: translateY(calc(-1 * var(--ds-space-1))); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes reveal-top { from { opacity: 0; transform: translateY(var(--ds-space-1)); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes conceal { from { opacity: 1; } to { opacity: 0; } }
+}
+
+.list[data-variant="danger"] .option[data-selected] { background: var(--ds-color-feedback-danger-bg); color: var(--ds-color-text-primary); }
+.list[data-variant="warning"] .option[data-selected] { background: var(--ds-color-feedback-warning-bg); color: var(--ds-color-text-primary); }
+.list[data-variant="secondary"] .option[data-selected] { background: var(--ds-color-surface-subtle); color: var(--ds-color-text-primary); }

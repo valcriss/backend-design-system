@@ -1,0 +1,80 @@
+{
+  "name": "InfoPanel",
+  "category": "display",
+  "status": "stable",
+  "summary": "Information or contextual feedback area with an icon and semantic emphasis.",
+  "import": "import { InfoPanel } from '@backoffice-ds/ui';",
+  "props": {
+    "variant": {
+      "type": "enum",
+      "values": [
+        "danger",
+        "warning",
+        "primary",
+        "secondary"
+      ],
+      "required": false,
+      "description": "Semantic emphasis; choose based on meaning, never color alone.",
+      "default": "secondary"
+    },
+    "title": {
+      "type": "string",
+      "required": false,
+      "description": "Optional translated heading."
+    },
+    "children": {
+      "type": "ReactNode",
+      "required": true,
+      "description": "Translated message or contextual content."
+    },
+    "announce": {
+      "type": "boolean",
+      "required": false,
+      "description": "Announces newly inserted messages; danger uses alert, others status.",
+      "default": false
+    }
+  },
+  "states": [
+    "danger",
+    "warning",
+    "primary",
+    "secondary"
+  ],
+  "usage": {
+    "useWhen": [
+      "Information or contextual feedback area with an icon and semantic emphasis."
+    ],
+    "avoidWhen": [
+      "Do not use as a replacement for unrelated controls."
+    ],
+    "rules": [
+      "Use semantic variants for meaning, never decorative color alone.",
+      "Always communicate status in translated text.",
+      "Use announce for newly occurring feedback, not every static message."
+    ]
+  },
+  "accessibility": [
+    "Icon is decorative; message communicates meaning. Optional live region for dynamic feedback."
+  ],
+  "tokens": [
+    "--ds-color-feedback-danger-bg",
+    "--ds-color-feedback-danger-text",
+    "--ds-color-feedback-info-bg",
+    "--ds-color-feedback-info-text",
+    "--ds-color-feedback-warning-bg",
+    "--ds-color-feedback-warning-text",
+    "--ds-color-surface-subtle",
+    "--ds-color-text-secondary",
+    "--ds-font-family-sans",
+    "--ds-font-line-height-normal",
+    "--ds-font-size-sm",
+    "--ds-motion-duration-fast",
+    "--ds-motion-duration-normal",
+    "--ds-motion-easing-standard",
+    "--ds-radius-md",
+    "--ds-space-1",
+    "--ds-space-3",
+    "--ds-space-4"
+  ],
+  "related": []
+}
