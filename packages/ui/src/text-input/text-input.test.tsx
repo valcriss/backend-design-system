@@ -13,5 +13,6 @@ describe('TextInput', () => {
     expect(result.violations).toEqual([]);
   });
   it('updates controlled text', async () => { render(<Example />); await userEvent.type(screen.getByRole('textbox', { name: 'Name' }), 'Jane'); expect(screen.getByRole('textbox')).toHaveValue('Jane'); });
+  it('masks a password', () => { const { container } = render(<TextInput label="Password" type="password" value="secret" onChange={() => {}} />); expect(container.querySelector('input')).toHaveAttribute('type', 'password'); });
   it('associates errors and disables entry', () => { render(<TextInput label="Name" value="" onChange={() => {}} error="Required" isDisabled />); expect(screen.getByRole('textbox')).toBeDisabled(); expect(screen.getByRole('textbox')).toHaveAttribute('aria-invalid', 'true'); });
 });

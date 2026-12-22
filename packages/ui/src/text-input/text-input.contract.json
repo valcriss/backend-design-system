@@ -10,6 +10,19 @@
       "required": true,
       "description": "Visible, translated field label."
     },
+    "type": {
+      "type": "enum",
+      "values": [
+        "text",
+        "email",
+        "password",
+        "url",
+        "time"
+      ],
+      "required": false,
+      "default": "text",
+      "description": "Native input type: email and url add keyboard hints and browser validation, password masks the value."
+    },
     "name": {
       "type": "string",
       "required": false,

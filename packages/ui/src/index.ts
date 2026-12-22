@@ -44,3 +44,7 @@ export { Dialog } from './dialog/dialog';
 export type { DialogProps } from './dialog/dialog';
 export { ProgressBar } from './progress-bar/progress-bar';
 export type { ProgressBarProps } from './progress-bar/progress-bar';
+export { TextArea } from './text-area/text-area';
+export type { TextAreaProps } from './text-area/text-area';
+export { MultiSelect } from './multi-select/multi-select';
+export type { MultiSelectProps } from './multi-select/multi-select';

@@ -860,6 +860,19 @@
       }
     },
     {
+      "name": "MultiSelect",
+      "category": "forms",
+      "status": "stable",
+      "summary": "Selection of several options from a short visible list.",
+      "import": "import { MultiSelect } from '@valcriss/backoffice-ds-ui';",
+      "files": {
+        "contract": "packages/ui/src/multi-select/multi-select.contract.json",
+        "guide": "packages/ui/src/multi-select/multi-select.md",
+        "examples": "packages/ui/src/multi-select/multi-select.examples.tsx",
+        "source": "packages/ui/src/multi-select/multi-select.tsx"
+      }
+    },
+    {
       "name": "NumberInput",
       "category": "forms",
       "status": "stable",
@@ -1000,6 +1013,19 @@
         "guide": "packages/ui/src/tags/tags.md",
         "examples": "packages/ui/src/tags/tags.examples.tsx",
         "source": "packages/ui/src/tags/tags.tsx"
+      }
+    },
+    {
+      "name": "TextArea",
+      "category": "forms",
+      "status": "stable",
+      "summary": "Multi-line text entry with label, help and validation.",
+      "import": "import { TextArea } from '@valcriss/backoffice-ds-ui';",
+      "files": {
+        "contract": "packages/ui/src/text-area/text-area.contract.json",
+        "guide": "packages/ui/src/text-area/text-area.md",
+        "examples": "packages/ui/src/text-area/text-area.examples.tsx",
+        "source": "packages/ui/src/text-area/text-area.tsx"
       }
     },
     {
