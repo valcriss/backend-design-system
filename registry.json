@@ -834,6 +834,19 @@
       }
     },
     {
+      "name": "Drawer",
+      "category": "overlays",
+      "status": "stable",
+      "summary": "Non-modal side panel that can be pinned beside the page.",
+      "import": "import { Drawer } from '@valcriss/backoffice-ds-ui';",
+      "files": {
+        "contract": "packages/ui/src/drawer/drawer.contract.json",
+        "guide": "packages/ui/src/drawer/drawer.md",
+        "examples": "packages/ui/src/drawer/drawer.examples.tsx",
+        "source": "packages/ui/src/drawer/drawer.tsx"
+      }
+    },
+    {
       "name": "FileInput",
       "category": "forms",
       "status": "stable",
