@@ -64,6 +64,12 @@
       "required": false,
       "description": "Increment.",
       "default": 1
+    },
+    "formatValue": {
+      "type": "function",
+      "signature": "(value: number) => string",
+      "required": false,
+      "description": "Translated text shown and announced instead of the number, for a scale of steps such as durations."
     }
   },
   "states": [
