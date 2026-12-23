@@ -1,0 +1,3 @@
+.player { display: flex; flex-wrap: wrap; align-items: end; gap: var(--ds-space-2); min-width: 0; font-family: var(--ds-font-family-sans); font-size: var(--ds-font-size-sm); color: var(--ds-color-text-primary); }
+.position { flex: 1 1 0; min-width: 0; }
+.error { flex-basis: 100%; margin: var(--ds-space-0); color: var(--ds-color-feedback-danger-text); }

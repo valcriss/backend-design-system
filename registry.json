@@ -743,6 +743,19 @@
   },
   "components": [
     {
+      "name": "AudioPlayer",
+      "category": "media",
+      "status": "stable",
+      "summary": "Plays one audio file with position and speed controls.",
+      "import": "import { AudioPlayer } from '@valcriss/backoffice-ds-ui';",
+      "files": {
+        "contract": "packages/ui/src/audio-player/audio-player.contract.json",
+        "guide": "packages/ui/src/audio-player/audio-player.md",
+        "examples": "packages/ui/src/audio-player/audio-player.examples.tsx",
+        "source": "packages/ui/src/audio-player/audio-player.tsx"
+      }
+    },
+    {
       "name": "Autocomplete",
       "category": "forms",
       "status": "stable",

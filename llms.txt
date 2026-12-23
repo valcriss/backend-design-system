@@ -7,6 +7,7 @@
 - [registry.json](registry.json): machine-readable index of tokens and components
 
 ## Components
+- [AudioPlayer](packages/ui/src/audio-player/audio-player.contract.json): Plays one audio file with position and speed controls. Guide: packages/ui/src/audio-player/audio-player.md. Examples: packages/ui/src/audio-player/audio-player.examples.tsx
 - [Autocomplete](packages/ui/src/autocomplete/autocomplete.contract.json): Text field offering suggestions while allowing free text. Guide: packages/ui/src/autocomplete/autocomplete.md. Examples: packages/ui/src/autocomplete/autocomplete.examples.tsx
 - [Badge](packages/ui/src/badge/badge.contract.json): Compact inline label indicating status or category. Guide: packages/ui/src/badge/badge.md. Examples: packages/ui/src/badge/badge.examples.tsx
 - [Breadcrumb](packages/ui/src/breadcrumb/breadcrumb.contract.json): Hierarchical navigation links with the current page identified. Guide: packages/ui/src/breadcrumb/breadcrumb.md. Examples: packages/ui/src/breadcrumb/breadcrumb.examples.tsx

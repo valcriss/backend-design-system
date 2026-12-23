@@ -1,0 +1,115 @@
+{
+  "name": "AudioPlayer",
+  "category": "media",
+  "status": "stable",
+  "summary": "Plays one audio file with position and speed controls.",
+  "import": "import { AudioPlayer } from '@valcriss/backoffice-ds-ui';",
+  "props": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": "Translated name of what is played, announced for the whole player."
+    },
+    "src": {
+      "type": "string",
+      "required": true,
+      "description": "Address of the audio file."
+    },
+    "playLabel": {
+      "type": "string",
+      "required": true,
+      "description": "Translated text of the play button."
+    },
+    "pauseLabel": {
+      "type": "string",
+      "required": true,
+      "description": "Translated text of the pause button."
+    },
+    "positionLabel": {
+      "type": "string",
+      "required": true,
+      "description": "Translated label of the position slider."
+    },
+    "speedLabel": {
+      "type": "string",
+      "required": true,
+      "description": "Translated name of the speed button, followed by the current speed."
+    },
+    "errorMessage": {
+      "type": "string",
+      "required": true,
+      "description": "Translated text shown when the file cannot be played."
+    },
+    "speed": {
+      "type": "number",
+      "required": false,
+      "description": "Playback rate, to keep it from one file to the next. Without it the player keeps its own, starting at 1."
+    },
+    "onSpeedChange": {
+      "type": "function",
+      "signature": "(speed: number) => void",
+      "required": false,
+      "description": "Receives the next rate: 0.75, 1, 1.25, 1.5, 1.75 or 2."
+    },
+    "onTimeChange": {
+      "type": "function",
+      "signature": "(seconds: number) => void",
+      "required": false,
+      "description": "Receives the position while playing or seeking, to follow the text."
+    },
+    "onEnded": {
+      "type": "function",
+      "signature": "() => void",
+      "required": false,
+      "description": "Called when the file has been played to the end."
+    },
+    "autoPlay": {
+      "type": "boolean",
+      "required": false,
+      "default": false,
+      "description": "Starts as soon as possible. The browser may refuse; the player then stays paused."
+    },
+    "isDisabled": {
+      "type": "boolean",
+      "required": false,
+      "default": false,
+      "description": "Prevents playing and seeking."
+    }
+  },
+  "states": [
+    "paused",
+    "playing",
+    "disabled",
+    "error"
+  ],
+  "usage": {
+    "useWhen": [
+      "Listening to a recording inside a screen: a voice sample, a narrated text."
+    ],
+    "avoidWhen": [
+      "Video, playlists or background music the user does not control."
+    ],
+    "rules": [
+      "Give every label as translated text.",
+      "Never start sound by itself unless the user asked for it (autoPlay after a choice they made).",
+      "Keep the text of what is said available next to the player."
+    ]
+  },
+  "accessibility": [
+    "The player is a group named by label; every control is a button or a native range.",
+    "The position is announced as elapsed and total time.",
+    "A file that cannot be played is announced as an alert."
+  ],
+  "tokens": [
+    "--ds-color-feedback-danger-text",
+    "--ds-color-text-primary",
+    "--ds-font-family-sans",
+    "--ds-font-size-sm",
+    "--ds-space-0",
+    "--ds-space-2"
+  ],
+  "related": [
+    "Slider",
+    "Button"
+  ]
+}
