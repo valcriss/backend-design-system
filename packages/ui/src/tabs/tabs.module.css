@@ -16,7 +16,7 @@
 .count {
   padding-inline: var(--ds-space-2);
   border-radius: var(--ds-radius-md);
-  background: var(--ds-color-surface-sunken);
+  background: var(--ds-color-action-secondary-hover);
   color: var(--ds-color-text-secondary);
   font-size: var(--ds-font-size-sm);
 }
