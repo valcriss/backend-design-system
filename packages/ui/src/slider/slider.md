@@ -15,6 +15,7 @@ Contract: [slider.contract.json](./slider.contract.json). Examples: [slider.exam
 - Use error to communicate validation; do not rely on color alone.
 - Use density tokens; never resize the control in product code.
 - Use a number input for precision-critical values.
+- When the steps stand for something else than their number (durations, levels), give formatValue.
 
 ## Accessibility
 - Native range exposes min, max and value; supports keyboard arrow keys.
