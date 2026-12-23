@@ -45,6 +45,7 @@
       "Do not use as a replacement for unrelated controls."
     ],
     "rules": [
+      "Always display a status with Badge, never as plain text or a custom colored element.",
       "Use semantic variants for meaning, never decorative color alone.",
       "Always communicate status in translated text.",
       "Use isFullWidth for the same status field across rows of a shared table or layout column, so badge edges align and labels are centered. Keep natural width outside that context."
