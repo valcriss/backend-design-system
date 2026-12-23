@@ -11,7 +11,7 @@ describe('Badge', () => {
     const result = await axe.run(container, { rules: { 'color-contrast': { enabled: false } } });
     expect(result.violations).toEqual([]);
   });
-  it('renders all semantic labels', () => { render(<Example />); expect(screen.getByText('Rejected')).toBeInTheDocument(); expect(screen.getByText('Archived')).toBeInTheDocument(); });
+  it('renders all semantic labels', () => { render(<Example />); expect(screen.getByText('Rejected')).toBeInTheDocument(); expect(screen.getByText('Archived')).toBeInTheDocument(); expect(screen.getByText('Approved')).toBeInTheDocument(); });
   it('uses the parent column width only when requested', () => {
     const { rerender } = render(<Example />);
     expect(screen.getByText('Archived')).not.toHaveAttribute('data-full-width');

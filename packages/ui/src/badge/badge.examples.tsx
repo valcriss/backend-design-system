@@ -3,7 +3,7 @@ import { Badge } from './badge';
 import { Table } from '../table/table';
 
 export function Example() {
-  return <div style={{ display: 'flex', gap: 'var(--ds-space-2)' }}><Badge variant="danger">Rejected</Badge><Badge variant="warning">Pending</Badge><Badge variant="primary">Active</Badge><Badge>Archived</Badge></div>;
+  return <div style={{ display: 'flex', gap: 'var(--ds-space-2)' }}><Badge variant="success">Approved</Badge><Badge variant="danger">Rejected</Badge><Badge variant="warning">Pending</Badge><Badge variant="primary">Active</Badge><Badge>Archived</Badge></div>;
 }
 
 export function ColumnExample() {

@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import styles from './badge.module.css';
 
 export interface BadgeProps {
-  variant?: 'danger' | 'warning' | 'primary' | 'secondary';
+  variant?: 'success' | 'danger' | 'warning' | 'primary' | 'secondary';
   isFullWidth?: boolean;
   children: ReactNode;
 }

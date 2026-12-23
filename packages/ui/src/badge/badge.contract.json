@@ -8,6 +8,7 @@
     "variant": {
       "type": "enum",
       "values": [
+        "success",
         "danger",
         "warning",
         "primary",
@@ -30,6 +31,7 @@
     }
   },
   "states": [
+    "success",
     "danger",
     "warning",
     "primary",
@@ -58,6 +60,8 @@
     "--ds-color-feedback-info-text",
     "--ds-color-feedback-warning-bg",
     "--ds-color-feedback-warning-text",
+    "--ds-color-feedback-success-bg",
+    "--ds-color-feedback-success-text",
     "--ds-color-surface-subtle",
     "--ds-color-text-secondary",
     "--ds-font-family-sans",

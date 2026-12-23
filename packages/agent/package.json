@@ -1,6 +1,6 @@
 {
   "name": "@valcriss/backoffice-ds-agent",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "type": "module",
   "description": "Versioned Backoffice Design System guide, registry, contracts and examples for AI agents.",
   "files": [
