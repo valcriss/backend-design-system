@@ -28,6 +28,7 @@
 - [Slider](packages/ui/src/slider/slider.contract.json): A single-value slider for a bounded numeric range. Guide: packages/ui/src/slider/slider.md. Examples: packages/ui/src/slider/slider.examples.tsx
 - [Switch](packages/ui/src/switch/switch.contract.json): On/off switch for an immediately applied setting. Guide: packages/ui/src/switch/switch.md. Examples: packages/ui/src/switch/switch.examples.tsx
 - [Table](packages/ui/src/table/table.contract.json): Data table with explicit ready, loading, empty, error and forbidden states. Guide: packages/ui/src/table/table.md. Examples: packages/ui/src/table/table.examples.tsx
+- [Tabs](packages/ui/src/tabs/tabs.contract.json): Switches between views of the same content. Guide: packages/ui/src/tabs/tabs.md. Examples: packages/ui/src/tabs/tabs.examples.tsx
 - [Tags](packages/ui/src/tags/tags.contract.json): A labeled list of tags with optional remove actions and semantic variants. Guide: packages/ui/src/tags/tags.md. Examples: packages/ui/src/tags/tags.examples.tsx
 - [TextArea](packages/ui/src/text-area/text-area.contract.json): Multi-line text entry with label, help and validation. Guide: packages/ui/src/text-area/text-area.md. Examples: packages/ui/src/text-area/text-area.examples.tsx
 - [TextInput](packages/ui/src/text-input/text-input.contract.json): Single-line text entry with label, help and validation. Guide: packages/ui/src/text-input/text-input.md. Examples: packages/ui/src/text-input/text-input.examples.tsx

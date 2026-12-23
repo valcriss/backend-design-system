@@ -1,0 +1,83 @@
+{
+  "name": "Tabs",
+  "category": "navigation",
+  "status": "stable",
+  "summary": "Switches between views of the same content.",
+  "import": "import { Tabs } from '@valcriss/backoffice-ds-ui';",
+  "props": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": "Translated accessible name of the tab list."
+    },
+    "items": {
+      "type": "TabItem[]",
+      "required": true,
+      "description": "Tabs in order: { id, label, count? }. Labels are translated; count is the number of records of the view."
+    },
+    "selectedId": {
+      "type": "string",
+      "required": true,
+      "description": "Id of the selected tab."
+    },
+    "onSelectionChange": {
+      "type": "function",
+      "signature": "(id: string) => void",
+      "required": true,
+      "description": "Called when another tab is chosen."
+    },
+    "children": {
+      "type": "ReactNode",
+      "required": true,
+      "description": "Contents of the selected view."
+    }
+  },
+  "states": [
+    "default",
+    "hovered",
+    "selected",
+    "focus-visible"
+  ],
+  "usage": {
+    "useWhen": [
+      "A few views of the same content, one at a time."
+    ],
+    "avoidWhen": [
+      "Moving between pages; use Sidebar or Breadcrumb.",
+      "Filtering on several values at once; use MultiSelect."
+    ],
+    "rules": [
+      "Keep labels short.",
+      "Render only the content of the selected view."
+    ]
+  },
+  "accessibility": [
+    "Uses the tab list, tab and tab panel roles; arrow keys move between tabs.",
+    "The tab list is named by label."
+  ],
+  "tokens": [
+    "--ds-border-width-thick",
+    "--ds-border-width-thin",
+    "--ds-color-action-primary-default",
+    "--ds-color-action-secondary-hover",
+    "--ds-color-border-default",
+    "--ds-color-focus-ring",
+    "--ds-color-text-primary",
+    "--ds-color-text-secondary",
+    "--ds-font-family-sans",
+    "--ds-font-size-md",
+    "--ds-font-size-sm",
+    "--ds-font-weight-semibold",
+    "--ds-motion-duration-fast",
+    "--ds-motion-easing-standard",
+    "--ds-radius-md",
+    "--ds-space-1",
+    "--ds-space-2",
+    "--ds-space-3",
+    "--ds-space-4"
+  ],
+  "related": [
+    "Sidebar",
+    "Breadcrumb"
+  ]
+}
