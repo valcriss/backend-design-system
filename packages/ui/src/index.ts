@@ -42,6 +42,8 @@ export { Tags } from './tags/tags';
 export type { TagsProps, TagItem } from './tags/tags';
 export { Dialog } from './dialog/dialog';
 export type { DialogProps } from './dialog/dialog';
+export { Drawer } from './drawer/drawer';
+export type { DrawerProps } from './drawer/drawer';
 export { ProgressBar } from './progress-bar/progress-bar';
 export type { ProgressBarProps } from './progress-bar/progress-bar';
 export { TextArea } from './text-area/text-area';
