@@ -28,6 +28,7 @@
 .small { width: min(calc(100dvw - var(--ds-space-4) * 2), calc(var(--ds-space-12) * 8)); }
 .medium { width: min(calc(100dvw - var(--ds-space-4) * 2), calc(var(--ds-space-12) * 12)); }
 .large { width: min(calc(100dvw - var(--ds-space-4) * 2), calc(var(--ds-space-12) * 18)); }
+.xlarge { width: min(calc(100dvw - var(--ds-space-4) * 2), calc(var(--ds-space-12) * 26)); }
 .header {
   display: flex;
   align-items: center;

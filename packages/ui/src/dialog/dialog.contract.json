@@ -9,7 +9,7 @@
     "closeLabel": { "type": "string", "required": true, "description": "Translated accessible label for the close button." },
     "isOpen": { "type": "boolean", "required": true, "description": "Controlled visibility." },
     "onClose": { "type": "function", "signature": "() => void", "required": true, "description": "Requests closing via the close button or Escape; the caller discards or confirms unsaved changes as appropriate." },
-    "size": { "type": "enum", "values": ["small", "medium", "large"], "default": "medium", "required": false, "description": "Preferred dialog width; all sizes adapt to the viewport." },
+    "size": { "type": "enum", "values": ["small", "medium", "large", "xlarge"], "default": "medium", "required": false, "description": "Preferred dialog width; all sizes adapt to the viewport." },
     "children": { "type": "ReactNode", "required": true, "description": "Dialog contents, including the form and its save/cancel buttons when applicable." }
   },
   "states": ["closed", "open", "scrollable"],

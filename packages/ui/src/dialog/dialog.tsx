@@ -9,7 +9,7 @@ export interface DialogProps {
   closeLabel: string;
   isOpen: boolean;
   onClose: () => void;
-  size?: 'small' | 'medium' | 'large';
+  size?: 'small' | 'medium' | 'large' | 'xlarge';
   children: ReactNode;
 }
 
