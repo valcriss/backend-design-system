@@ -205,3 +205,7 @@ scripts/           génération du registre
 ## Ajouter un composant
 
 Voir la checklist dans [AGENTS.md](AGENTS.md#contributing-a-component-checklist). Après chaque changement de tokens ou de contrat, lancez `pnpm registry`, la CI échoue si `registry.json` est périmé.
+
+## Licence
+
+[MIT](LICENSE). Les icônes Font Awesome Free incluses dans les composants restent sous [CC BY 4.0](packages/ui/src/internal/FONT-AWESOME.md).
