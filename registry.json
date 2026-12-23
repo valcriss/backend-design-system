@@ -1016,6 +1016,19 @@
       }
     },
     {
+      "name": "Tabs",
+      "category": "navigation",
+      "status": "stable",
+      "summary": "Switches between views of the same content.",
+      "import": "import { Tabs } from '@valcriss/backoffice-ds-ui';",
+      "files": {
+        "contract": "packages/ui/src/tabs/tabs.contract.json",
+        "guide": "packages/ui/src/tabs/tabs.md",
+        "examples": "packages/ui/src/tabs/tabs.examples.tsx",
+        "source": "packages/ui/src/tabs/tabs.tsx"
+      }
+    },
+    {
       "name": "Tags",
       "category": "display",
       "status": "stable",

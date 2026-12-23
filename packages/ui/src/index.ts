@@ -50,3 +50,5 @@ export { TextArea } from './text-area/text-area';
 export type { TextAreaProps } from './text-area/text-area';
 export { MultiSelect } from './multi-select/multi-select';
 export type { MultiSelectProps } from './multi-select/multi-select';
+export { Tabs } from './tabs/tabs';
+export type { TabsProps, TabItem } from './tabs/tabs';
