@@ -17,8 +17,8 @@
       "secondary": { "$value": "{color.neutral.300}" },
       "disabled": { "$value": "{color.neutral.600}" },
       "inverse": { "$value": "{color.neutral.950}" },
-      "link": { "$value": "{color.blue.300}" },
-      "link-hover": { "$value": "{color.blue.100}" }
+      "link": { "$value": "{color.blue.400}" },
+      "link-hover": { "$value": "{color.blue.200}" }
     },
     "action": {
       "primary": {
