@@ -39,6 +39,7 @@
     "--ds-border-width-thick",
     "--ds-color-focus-ring",
     "--ds-color-text-link",
+    "--ds-color-text-link-hover",
     "--ds-color-text-primary",
     "--ds-color-text-secondary",
     "--ds-font-family-sans",

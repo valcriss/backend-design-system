@@ -1,0 +1,7 @@
+/* Plain links written by consuming applications. Zero specificity: components and applications can override. */
+:where(a[href]) { color: var(--ds-color-text-link); text-decoration: none; }
+:where(a[href]:hover) { color: var(--ds-color-text-link-hover); }
+
+@media (prefers-reduced-motion: no-preference) {
+  :where(a[href]) { transition: color var(--ds-motion-duration-fast) var(--ds-motion-easing-standard); }
+}

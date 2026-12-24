@@ -125,7 +125,17 @@
         "tier": "semantic",
         "value": "#1a4fb8",
         "variants": {
-          "dark": "#94b6ff"
+          "dark": "#6b97ff"
+        }
+      },
+      {
+        "path": "color.text.link-hover",
+        "cssVar": "--ds-color-text-link-hover",
+        "type": "color",
+        "tier": "semantic",
+        "value": "#12306d",
+        "variants": {
+          "dark": "#bcd2ff"
         }
       },
       {
