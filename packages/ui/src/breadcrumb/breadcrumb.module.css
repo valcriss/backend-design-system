@@ -4,11 +4,10 @@
 .item { display: flex; align-items: center; gap: var(--ds-space-2); }
 .item [aria-current] { color: var(--ds-color-text-primary); font-weight: var(--ds-font-weight-medium); }
 .link { color: var(--ds-color-text-link); text-decoration: none; }
-.link:hover { text-decoration: underline; }
 .link:focus-visible { outline: var(--ds-border-width-thick) solid var(--ds-color-focus-ring); outline-offset: var(--ds-space-1); }
 .separator { display: inline-flex; font-size: var(--ds-font-size-xs); }
 
-.link:hover { color: var(--ds-color-text-primary); }
+.link:hover { color: var(--ds-color-text-link-hover); }
 
 @media (prefers-reduced-motion: no-preference) {
   .link { transition: color var(--ds-motion-duration-fast) var(--ds-motion-easing-standard); }

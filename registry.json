@@ -129,6 +129,16 @@
         }
       },
       {
+        "path": "color.text.link-hover",
+        "cssVar": "--ds-color-text-link-hover",
+        "type": "color",
+        "tier": "semantic",
+        "value": "#12306d",
+        "variants": {
+          "dark": "#dbe7ff"
+        }
+      },
+      {
         "path": "color.action.primary.default",
         "cssVar": "--ds-color-action-primary-default",
         "type": "color",

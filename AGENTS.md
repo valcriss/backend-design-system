@@ -20,6 +20,7 @@ If a component or token is not in the registry, it does not exist. Do not invent
 - Use **semantic** color tokens (`color.surface.*`, `color.text.*`, `color.border.*`, `color.action.*`, `color.feedback.*`). The raw palette (`color.blue.600`...) is not consumable.
 - Do not set height, padding or font size on controls. They follow density tokens (`[data-density]`).
 - Handlers are `onPress`, never `onClick`.
+- **Links:** write a plain `<a href>`: `styles.css` styles it. A link is never underlined; hovering changes its color only. Do not restyle links.
 - Every data view handles all states: loading, empty, error, forbidden. (Conventions will live in `conventions/`.)
 - User-facing text goes through the i18n layer in real screens. Literals appear only in examples.
 - Destructive actions require a confirmation step.

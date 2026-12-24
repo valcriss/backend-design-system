@@ -15,7 +15,7 @@ export default defineConfig({
     sourcemap: true,
     cssCodeSplit: false,
     lib: {
-      entry: 'src/index.ts',
+      entry: 'src/library.ts',
       formats: ['es'],
       fileName: 'index',
       cssFileName: 'ui',
