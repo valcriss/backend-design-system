@@ -52,3 +52,5 @@ export { MultiSelect } from './multi-select/multi-select';
 export type { MultiSelectProps } from './multi-select/multi-select';
 export { Tabs } from './tabs/tabs';
 export type { TabsProps, TabItem } from './tabs/tabs';
+export { AudioPlayer } from './audio-player/audio-player';
+export type { AudioPlayerProps } from './audio-player/audio-player';

@@ -1,6 +1,6 @@
 {
   "name": "@valcriss/backoffice-ds-agent",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "license": "MIT",
   "type": "module",
   "description": "Versioned Backoffice Design System guide, registry, contracts and examples for AI agents.",
