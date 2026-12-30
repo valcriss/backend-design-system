@@ -143,7 +143,7 @@
         "cssVar": "--ds-color-action-primary-default",
         "type": "color",
         "tier": "semantic",
-        "value": "#5d80ef",
+        "value": "#4a69d8",
         "variants": {
           "dark": "#5d80ef"
         }
@@ -153,7 +153,7 @@
         "cssVar": "--ds-color-action-primary-hover",
         "type": "color",
         "tier": "semantic",
-        "value": "#6485f0",
+        "value": "#3f5bc0",
         "variants": {
           "dark": "#6b89ef"
         }
@@ -163,7 +163,7 @@
         "cssVar": "--ds-color-action-primary-active",
         "type": "color",
         "tier": "semantic",
-        "value": "#6b89ef",
+        "value": "#354da6",
         "variants": {
           "dark": "#7d9af3"
         }
@@ -274,7 +274,7 @@
         "cssVar": "--ds-color-action-danger-default",
         "type": "color",
         "tier": "semantic",
-        "value": "#da4c61",
+        "value": "#c4374d",
         "variants": {
           "dark": "#da4c61"
         }
@@ -284,7 +284,7 @@
         "cssVar": "--ds-color-action-danger-hover",
         "type": "color",
         "tier": "semantic",
-        "value": "#df576b",
+        "value": "#ab2b40",
         "variants": {
           "dark": "#e36377"
         }
@@ -294,7 +294,7 @@
         "cssVar": "--ds-color-action-danger-active",
         "type": "color",
         "tier": "semantic",
-        "value": "#e36377",
+        "value": "#932236",
         "variants": {
           "dark": "#eb8192"
         }
@@ -344,7 +344,7 @@
         "cssVar": "--ds-color-action-warning-text",
         "type": "color",
         "tier": "semantic",
-        "value": "#ffffff",
+        "value": "#0d1117",
         "variants": {
           "dark": "#0d1117"
         }
@@ -414,7 +414,7 @@
         "cssVar": "--ds-color-feedback-warning-text",
         "type": "color",
         "tier": "semantic",
-        "value": "#e2a137",
+        "value": "#7a4a00",
         "variants": {
           "dark": "#f4d5a0"
         }
@@ -434,7 +434,7 @@
         "cssVar": "--ds-color-feedback-danger-text",
         "type": "color",
         "tier": "semantic",
-        "value": "#da4c61",
+        "value": "#c4374d",
         "variants": {
           "dark": "#fad7d5"
         }

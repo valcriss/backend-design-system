@@ -23,9 +23,9 @@
     },
     "action": {
       "primary": {
-        "default": { "$value": "{color.indigo.600}" },
-        "hover": { "$value": "{color.indigo.500}" },
-        "active": { "$value": "{color.indigo.400}" },
+        "default": { "$value": "{color.indigo.700}" },
+        "hover": { "$value": "{color.indigo.800}" },
+        "active": { "$value": "{color.indigo.900}" },
         "text": { "$value": "{color.white}" }
       },
       "secondary": {
@@ -44,16 +44,16 @@
         "hover": { "$value": "{color.neutral.50}", "$description": "Subtle highlight for hovered or focused menu entries." }
       },
       "danger": {
-        "default": { "$value": "{color.rose.600}" },
-        "hover": { "$value": "{color.rose.500}" },
-        "active": { "$value": "{color.rose.400}" },
+        "default": { "$value": "{color.rose.700}" },
+        "hover": { "$value": "{color.rose.800}" },
+        "active": { "$value": "{color.rose.900}" },
         "text": { "$value": "{color.white}" }
       },
       "warning": {
         "default": { "$value": "{color.amber.500}" },
         "hover": { "$value": "{color.amber.600}" },
         "active": { "$value": "{color.amber.700}" },
-        "text": { "$value": "{color.white}" }
+        "text": { "$value": "{color.neutral.950}" }
       },
       "disabled": {
         "default": { "$value": "{color.neutral.100}" },
@@ -70,11 +70,11 @@
       },
       "warning": {
         "bg": { "$value": "{color.amber.50}" },
-        "text": { "$value": "{color.amber.500}" }
+        "text": { "$value": "{color.amber.800}" }
       },
       "danger": {
         "bg": { "$value": "{color.red.50}" },
-        "text": { "$value": "{color.rose.600}" }
+        "text": { "$value": "{color.rose.700}" }
       },
       "info": {
         "bg": { "$value": "{color.blue.50}" },
