@@ -274,7 +274,7 @@
         "cssVar": "--ds-color-action-danger-default",
         "type": "color",
         "tier": "semantic",
-        "value": "#da4c61",
+        "value": "#c4374d",
         "variants": {
           "dark": "#da4c61"
         }
@@ -284,7 +284,7 @@
         "cssVar": "--ds-color-action-danger-hover",
         "type": "color",
         "tier": "semantic",
-        "value": "#df576b",
+        "value": "#ab2b40",
         "variants": {
           "dark": "#e36377"
         }
@@ -294,7 +294,7 @@
         "cssVar": "--ds-color-action-danger-active",
         "type": "color",
         "tier": "semantic",
-        "value": "#e36377",
+        "value": "#932236",
         "variants": {
           "dark": "#eb8192"
         }
@@ -434,7 +434,7 @@
         "cssVar": "--ds-color-feedback-danger-text",
         "type": "color",
         "tier": "semantic",
-        "value": "#da4c61",
+        "value": "#c4374d",
         "variants": {
           "dark": "#fad7d5"
         }
